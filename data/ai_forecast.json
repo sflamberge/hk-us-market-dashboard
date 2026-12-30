@@ -1,20 +1,20 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2026-12-30 17:14 HKT",
-  "updated_at_iso": "2026-12-30T17:14:11.763268+08:00",
+  "updated_at_hkt": "2026-12-30 21:52 HKT",
+  "updated_at_iso": "2026-12-30T21:52:42.315513+08:00",
   "engine_mode": "quant_fallback",
   "engine_label": "客觀量化規則引擎（未配置 LLM_API_KEY）",
   "disclaimer": "本系統僅基於客觀歷史價量與技術指標進行情境推演，不構成任何投資建議或買賣依據。",
   "macro_weather": {
-    "status": "neutral",
-    "label": "多空拉鋸觀望",
-    "summary": "標普期貨 +0.03%；納指期貨 +0.24%；VIX 報 15.74；10Y 美債息 5.06%；離岸人民幣 6.6617 (-0.65%)",
+    "status": "bullish",
+    "label": "風險偏好偏多",
+    "summary": "標普期貨 +0.10%；納指期貨 +0.53%；VIX 報 15.60；10Y 美債息 5.09%；離岸人民幣 6.6520 (-0.79%)",
     "indicators": [
       {
         "symbol": "ES=F",
         "name": "標普期貨",
-        "price": 7457.25,
-        "change_pct_1d": 0.03,
+        "price": 7462.75,
+        "change_pct_1d": 0.1,
         "decimals": 2,
         "unit": "pts",
         "last_date": "2026-12-30"
@@ -22,8 +22,8 @@
       {
         "symbol": "NQ=F",
         "name": "納指期貨",
-        "price": 28087.25,
-        "change_pct_1d": 0.24,
+        "price": 28169.25,
+        "change_pct_1d": 0.53,
         "decimals": 2,
         "unit": "pts",
         "last_date": "2026-12-30"
@@ -31,8 +31,8 @@
       {
         "symbol": "^VIX",
         "name": "VIX 恐慌指數",
-        "price": 15.74,
-        "change_pct_1d": 1.22,
+        "price": 15.6,
+        "change_pct_1d": 0.32,
         "decimals": 2,
         "unit": "",
         "last_date": "2026-12-30"
@@ -40,17 +40,17 @@
       {
         "symbol": "^TNX",
         "name": "美國 10Y 債息",
-        "price": 5.064,
-        "change_pct_1d": 0.56,
+        "price": 5.093,
+        "change_pct_1d": 0.57,
         "decimals": 3,
         "unit": "%",
-        "last_date": "2026-12-29"
+        "last_date": "2026-12-30"
       },
       {
         "symbol": "CNH=X",
         "name": "離岸人民幣 (USD/CNH)",
-        "price": 6.6617,
-        "change_pct_1d": -0.65,
+        "price": 6.652,
+        "change_pct_1d": -0.79,
         "decimals": 4,
         "unit": "",
         "last_date": "2026-12-30"
@@ -132,13 +132,13 @@
       "decimals": 2,
       "last_date": "2026-12-30",
       "current_price": 3.46,
-      "change_pct_1d": 1.05,
-      "change_pct_5d": -2.54,
-      "change_pct_20d": -3.67,
+      "change_pct_1d": 0.52,
+      "change_pct_5d": -0.8,
+      "change_pct_20d": -1.54,
       "outlook_5_10d": {
         "bias": "區間整理",
         "tone": "neutral",
-        "headline": "均線交織方向待明，觀察 S1 (3.41) 與 R1 (3.48) 突破方向"
+        "headline": "均線交織方向待明，觀察 S1 (3.41) 與 R1 (3.49) 突破方向"
       },
       "key_levels": {
         "s2": {
@@ -150,8 +150,8 @@
           "reason": "近 10 日低位 (3.41)"
         },
         "r1": {
-          "price": 3.48,
-          "reason": "MA20 月線 (3.48)"
+          "price": 3.49,
+          "reason": "MA10 均線 (3.49)"
         },
         "r2": {
           "price": 3.54,
@@ -159,19 +159,19 @@
         }
       },
       "rationale": [
-        "均線結構：承壓月季線下方（偏弱結構），現價 3.46 對比 MA10(3.50) / MA20(3.48) / MA50(3.63)。",
-        "動能指標：14日 RSI 報 44.3，MACD 柱狀圖 +0.023（前值 +0.029，紅柱收斂（多頭動能放緩）），處於近 20 日區間 42.5% 分位。",
-        "量價與關鍵位：量比 1.09x（量能平穩）；存在 2026-12-28 未補向下裂口（阻力帶）（3.54–3.55）。"
+        "均線結構：承壓月季線下方（偏弱結構），現價 3.46 對比 MA10(3.49) / MA20(3.48) / MA50(3.62)。",
+        "動能指標：14日 RSI 報 44.3，MACD 柱狀圖 +0.018（前值 +0.021，紅柱收斂（多頭動能放緩）），處於近 20 日區間 42.5% 分位。",
+        "量價與關鍵位：量比 1.10x（量能平穩）；存在 2026-12-28 未補向下裂口（阻力帶）（3.54–3.55）。"
       ],
-      "invalidation_condition": "若日線收盤向上突破 R1（3.48）或向下跌破 S1（3.41）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
+      "invalidation_condition": "若日線收盤向上突破 R1（3.49）或向下跌破 S1（3.41）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
       "metrics": {
-        "ma10": 3.5,
+        "ma10": 3.49,
         "ma20": 3.48,
-        "ma50": 3.63,
-        "rsi14": 44.26,
-        "macd_hist": 0.023,
+        "ma50": 3.62,
+        "rsi14": 44.31,
+        "macd_hist": 0.018,
         "macd_state": "紅柱收斂（多頭動能放緩）",
-        "volume_ratio": 1.09,
+        "volume_ratio": 1.1,
         "high_20d": 3.59,
         "low_20d": 3.36,
         "range_pos_20d_pct": 42.5,
