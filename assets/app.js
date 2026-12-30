@@ -96,7 +96,7 @@
       const repo = pathParts[0] || `${owner}.github.io`;
       return `https://github.com/${owner}/${repo}/actions/workflows/update_dashboard.yml`;
     }
-    return "https://github.com";
+    return "https://github.com/sflamberge/hk-us-market-dashboard/actions/workflows/update_dashboard.yml";
   }
 
   async function fetchJsonSafely(url, bustCache = false) {
