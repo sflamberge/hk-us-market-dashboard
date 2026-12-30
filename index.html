@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>港美股自動化看盤系統 · Market Brief & AI 推演</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231E4E79'/%3E%3Cpath d='M6 22l6-6 5 5 9-11' fill='none' stroke='%2314B896' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <!-- Mobile backdrop -->
+  <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- Left Sidebar -->
+    <aside id="sidebar" class="sidebar" aria-label="主導覽選單">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l5-5 4 4 8-9" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 7h5v5" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title">QUANT PULSE</div>
+          <div class="brand-sub">港美股自動化看盤</div>
+        </div>
+        <button id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="收合選單">✕</button>
+      </div>
+
+      <div class="sidebar-section-label">核心看盤</div>
+      <nav class="sidebar-nav" role="tablist" aria-label="頁面切換">
+        <!-- 1st item: Market Brief (default active) -->
+        <button
+          id="nav-brief"
+          class="nav-item is-active"
+          data-tab="brief"
+          role="tab"
+          aria-selected="true"
+          aria-controls="panel-brief"
+        >
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7" rx="1.5" />
+              <rect x="14" y="3" width="7" height="7" rx="1.5" />
+              <rect x="3" y="14" width="7" height="7" rx="1.5" />
+              <rect x="14" y="14" width="7" height="7" rx="1.5" />
+            </svg>
+          </span>
+          <span class="nav-label">市場總結</span>
+          <span class="nav-badge">首頁</span>
+        </button>
+
+        <!-- 2nd item: AI Forecast -->
+        <button
+          id="nav-forecast"
+          class="nav-item"
+          data-tab="forecast"
+          role="tab"
+          aria-selected="false"
+          aria-controls="panel-forecast"
+        >
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18.5 16l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z" />
+            </svg>
+          </span>
+          <span class="nav-label">AI 推演</span>
+          <span class="nav-pill" id="nav-forecast-count">--</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-divider"></div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-title">
+          <span class="live-dot"></span>
+          雲端自動更新排程（HKT）
+        </div>
+        <ul class="schedule-list">
+          <li><span>08:30</span><span>港股盤前</span></li>
+          <li><span>12:15</span><span>港股午盤休市</span></li>
+          <li><span>16:30</span><span>港股收盤後</span></li>
+          <li><span>21:00</span><span>美股盤前</span></li>
+          <li><span>00:00</span><span>美股盤中</span></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-footer">
+        <div class="cache-meta">
+          <span class="cache-meta-label">最新快取快照</span>
+          <span id="sidebar-updated-at" class="cache-meta-time">載入中...</span>
+        </div>
+        <div class="architecture-tag">GitHub Actions ＋ Pages 純靜態架構</div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="main-wrap">
+      <!-- Top Static Utility Bar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="open-sidebar-btn" class="icon-btn mobile-only" aria-label="開啟選單">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+          <div class="topbar-breadcrumb">
+            <span class="status-pill" id="topbar-cache-status">純靜態快取 · 零延遲讀取</span>
+            <span class="topbar-time" id="topbar-updated-at"></span>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="btn-refresh-cache" class="btn btn-secondary" type="button">
+            <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20.49 9A9 9 0 005.64 5.64L4 7m16 10l-1.64 1.36A9 9 0 013.51 15" />
+            </svg>
+            <span>重新整理快取</span>
+          </button>
+
+          <a
+            id="btn-github-actions"
+            class="btn btn-primary"
+            href="https://github.com"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+            </svg>
+            <span>前往 GitHub Actions 遠端觸發更新</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Main Content Panels -->
+      <main class="content">
+        <!-- TAB 1: MARKET BRIEF (DEFAULT HOMEPAGE) -->
+        <section id="panel-brief" class="tab-panel is-active" role="tabpanel" aria-labelledby="nav-brief">
+          <div class="hero-surface">
+            <div class="hero-header">
+              <div class="hero-title-group">
+                <div class="eyebrow">QUANT PULSE / MARKET BRIEF</div>
+                <div class="hero-title-row">
+                  <h1 class="page-title">市場總結</h1>
+                  <button class="hero-pill hero-pill-blue" type="button" data-jump-tab="forecast">
+                    <span>AI 推演氣象站</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="hero-pill hero-pill-gold" type="button" data-jump-tab="forecast" data-jump-target="stocks-section">
+                    <span>自選股位階</span>
+                    <span aria-hidden="true">↗</span>
+                  </button>
+                </div>
+                <p class="page-subtitle">短線動能 · 中期結構 · 跨市場 8 資產日線收市基準</p>
+              </div>
+              <div class="hero-meta-chip" id="brief-snapshot-chip">
+                <span class="spark-icon" aria-hidden="true">✦</span>
+                <span id="brief-updated-label">數據載入中...</span>
+              </div>
+            </div>
+
+            <!-- Missing data placeholder (shown only when data/market_brief.json is absent) -->
+            <div id="brief-empty-state" class="empty-state-card" hidden>
+              <div class="empty-icon" aria-hidden="true">⏳</div>
+              <h2>等待首次數據更新</h2>
+              <p>
+                尚未偵測到 <code>./data/market_brief.json</code> 快取檔案。請透過 GitHub Actions 手動觸發一次更新，或在本機執行
+                <code>python src/market_brief.py</code> 生成首份市場快照。
+              </p>
+              <div class="empty-actions">
+                <button class="btn btn-secondary" type="button" data-action="refresh">重新檢查快取</button>
+                <a class="btn btn-primary" id="empty-brief-actions-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+                  前往 GitHub Actions 觸發首次更新
+                </a>
+              </div>
+            </div>
+
+            <!-- Market Brief Live Content -->
+            <div id="brief-content">
+              <!-- Upper 3-Column Summary Cards -->
+              <div class="brief-cards-grid">
+                <!-- Left Card: Short-Term Strength (5D) -->
+                <article class="card brief-card accent-teal">
+                  <div class="brief-card-head">
+                    <div class="brief-card-title">
+                      <span class="icon-badge icon-badge-teal" aria-hidden="true">⚡</span>
+                      <span>短線強弱</span>
+                    </div>
+                    <span class="card-tag">近 5 根日線</span>
+                  </div>
+                  <div id="card-short-term" class="extreme-list">
+                    <div class="skeleton-row"></div>
+                    <div class="skeleton-row"></div>
+                  </div>
+                </article>
+
+                <!-- Middle Card: Medium-Term Strength (20D) -->
+                <article class="card brief-card accent-indigo">
+                  <div class="brief-card-head">
+                    <div class="brief-card-title">
+                      <span class="icon-badge icon-badge-indigo" aria-hidden="true">↗</span>
+                      <span>中期強弱</span>
+                    </div>
+                    <span class="card-tag">各自當前波段</span>
+                  </div>
+                  <div id="card-medium-term" class="extreme-list">
+                    <div class="skeleton-row"></div>
+                    <div class="skeleton-row"></div>
+                  </div>
+                </article>
+
+                <!-- Right Card: HSI Focus -->
+                <article class="card brief-card hsi-focus-card accent-amber">
+                  <div class="brief-card-head">
+                    <div class="brief-card-title">
+                      <span>恒指焦點</span>
+                    </div>
+                    <span class="card-tag" id="hsi-trade-date">--</span>
+                  </div>
+
+                  <div class="hsi-boundary-row">
+                    <span class="hsi-boundary-label">現貨分界</span>
+                    <span id="hsi-spot-boundary" class="hsi-boundary-value">--</span>
+                  </div>
+                  <div id="hsi-boundary-note" class="hsi-sub-note">讀取 AI 推演 S1–R1 連動區間中...</div>
+
+                  <div class="hsi-strength-block">
+                    <div class="hsi-strength-head">
+                      <span class="hsi-strength-title">恒指強度</span>
+                      <div class="hsi-strength-right">
+                        <span id="hsi-strength-score" class="hsi-score-num">--/100</span>
+                        <span id="hsi-strength-badge" class="hsi-tier-badge">--</span>
+                      </div>
+                    </div>
+
+                    <!-- 5-segment horizontal gradient progress meter -->
+                    <div class="strength-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="hsi-strength-meter">
+                      <div class="strength-meter-fill" id="hsi-strength-fill"></div>
+                      <div class="strength-meter-segments" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                      </div>
+                    </div>
+
+                    <div id="hsi-factor-chips" class="hsi-factor-chips"></div>
+                    <div id="hsi-snapshot-note" class="hsi-snapshot-note">現貨 · 延遲快照 --</div>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Lower Card: Diverging Bar Chart -->
+              <article class="card comparison-card">
+                <div class="comparison-head">
+                  <div>
+                    <h2 class="section-card-title">市場表現對比</h2>
+                    <p id="comparison-subtitle" class="section-card-sub">近 5 根完整日線，收市變幅</p>
+                  </div>
+
+                  <div class="segmented-control" role="tablist" aria-label="時間維度切換">
+                    <button class="seg-btn" type="button" data-tf="1d" role="tab" aria-selected="false">
+                      一日 · 市場動能
+                    </button>
+                    <button class="seg-btn is-active" type="button" data-tf="5d" role="tab" aria-selected="true">
+                      短線 · 5 根日線
+                    </button>
+                    <button class="seg-btn" type="button" data-tf="20d" role="tab" aria-selected="false">
+                      中期 · 當前波段
+                    </button>
+                  </div>
+                </div>
+
+                <div class="diverging-axis" aria-hidden="true">
+                  <div class="axis-label-col"></div>
+                  <div class="axis-track-col">
+                    <span class="axis-minus">−</span>
+                    <span class="axis-zero">0%</span>
+                    <span class="axis-plus">+</span>
+                  </div>
+                  <div class="axis-val-col"></div>
+                </div>
+
+                <div id="diverging-chart" class="diverging-chart"></div>
+
+                <div id="comparison-footer" class="comparison-footer">
+                  有效比較：--
+                </div>
+              </article>
+
+              <!-- Cross-Tab Seamless Bridge Card -->
+              <article class="card insights-bridge-card">
+                <div class="insights-bridge-head">
+                  <div class="insights-bridge-left">
+                    <div class="insights-icon" aria-hidden="true">✦</div>
+                    <div>
+                      <div class="eyebrow">MARKET / INSIGHTS</div>
+                      <h2 class="section-card-title">AI 市場觀察 · 大盤 5–10 日推演速覽</h2>
+                    </div>
+                  </div>
+                  <button class="btn btn-secondary" type="button" data-jump-tab="forecast">
+                    查看完整 AI 推演與個股位階 →
+                  </button>
+                </div>
+                <div id="brief-ai-preview" class="ai-preview-strip"></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: AI FORECAST -->
+        <section id="panel-forecast" class="tab-panel" role="tabpanel" aria-labelledby="nav-forecast" hidden>
+          <div class="hero-surface hero-surface-forecast">
+            <div class="hero-header">
+              <div class="hero-title-group">
+                <div class="eyebrow">QUANT ENGINE / AI FORECAST</div>
+                <div class="hero-title-row">
+                  <h1 class="page-title">AI 推演</h1>
+                  <span id="forecast-engine-badge" class="engine-badge">客觀量化推演</span>
+                </div>
+                <p class="page-subtitle">大盤指數氣象站 ＋ 港美股自選股 5–10 日關鍵位階與失效條件</p>
+              </div>
+              <div class="hero-meta-chip">
+                <span class="spark-icon" aria-hidden="true">✦</span>
+                <span id="forecast-updated-label">數據載入中...</span>
+              </div>
+            </div>
+
+            <!-- Missing data placeholder -->
+            <div id="forecast-empty-state" class="empty-state-card" hidden>
+              <div class="empty-icon" aria-hidden="true">⏳</div>
+              <h2>等待首次數據更新</h2>
+              <p>
+                尚未偵測到 <code>./data/ai_forecast.json</code> 快取檔案。請透過 GitHub Actions 執行更新流程，或在本機依序執行
+                <code>python src/calc_forecast_metrics.py</code> 與 <code>python src/run_ai_forecast.py</code>。
+              </p>
+              <div class="empty-actions">
+                <button class="btn btn-secondary" type="button" data-action="refresh">重新檢查快取</button>
+                <a class="btn btn-primary" id="empty-forecast-actions-link" href="https://github.com" target="_blank" rel="noopener noreferrer">
+                  前往 GitHub Actions 觸發首次更新
+                </a>
+              </div>
+            </div>
+
+            <!-- Forecast Live Content -->
+            <div id="forecast-content">
+              <!-- Upper Section: Macro Weather Station + 4 Major Indices -->
+              <div class="forecast-section">
+                <div class="section-heading-row">
+                  <div>
+                    <h2 class="section-heading">大盤指數推演氣象站</h2>
+                    <p class="section-desc">盤前期貨風向燈號與港美 4 大核心指數 5–10 日結構推演</p>
+                  </div>
+                </div>
+
+                <!-- Pre-market Futures Wind-Vane Bar -->
+                <article class="card weather-banner" id="macro-weather-bar">
+                  <div class="weather-status-wrap">
+                    <span class="weather-light" id="weather-light"></span>
+                    <div>
+                      <div class="weather-kicker">盤前期貨與宏觀風向燈號</div>
+                      <div class="weather-title" id="weather-title">讀取中...</div>
+                    </div>
+                  </div>
+                  <div class="weather-indicators" id="weather-indicators"></div>
+                </article>
+
+                <!-- 4 Major Indices Grid -->
+                <div id="indices-grid" class="forecast-grid forecast-grid-indices"></div>
+              </div>
+
+              <!-- Lower Section: Watchlist Stock Forecast Grid -->
+              <div id="stocks-section" class="forecast-section">
+                <div class="section-heading-row stocks-toolbar">
+                  <div>
+                    <h2 class="section-heading">個股走勢推演卡片網格</h2>
+                    <p class="section-desc">嚴格對齊 S2 ◄ S1 ◄ [現價] ► R1 ► R2 價位區間條、量價依據與失效條件</p>
+                  </div>
+                  <div class="stocks-controls">
+                    <div class="filter-pills" role="group" aria-label="市場篩選">
+                      <button class="filter-btn is-active" type="button" data-market="all">全部</button>
+                      <button class="filter-btn" type="button" data-market="hk">港股 HK</button>
+                      <button class="filter-btn" type="button" data-market="us">美股 US</button>
+                    </div>
+                    <input
+                      id="stock-search"
+                      class="search-input"
+                      type="search"
+                      placeholder="搜尋代碼或名稱..."
+                      aria-label="搜尋自選股"
+                    />
+                  </div>
+                </div>
+
+                <div id="stocks-grid" class="forecast-grid forecast-grid-stocks"></div>
+              </div>
+
+              <div class="disclaimer-box" id="forecast-disclaimer">
+                本系統僅基於客觀歷史價量與技術指標進行情境推演，不構成任何投資建議或買賣依據。
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/app.js" defer></script>
+</body>
+</html>

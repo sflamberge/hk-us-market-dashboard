@@ -1,0 +1,978 @@
+{
+  "schema_version": "1.0",
+  "updated_at_hkt": "2026-12-30 14:02 HKT",
+  "updated_at_iso": "2026-12-30T14:02:59.555460+08:00",
+  "engine_mode": "quant_fallback",
+  "engine_label": "客觀量化規則引擎（未配置 LLM_API_KEY）",
+  "disclaimer": "本系統僅基於客觀歷史價量與技術指標進行情境推演，不構成任何投資建議或買賣依據。",
+  "macro_weather": {
+    "status": "bullish",
+    "label": "風險偏好偏多",
+    "summary": "標普期貨 +0.17%；納指期貨 +0.44%；VIX 報 15.55；10Y 美債息 5.06%；離岸人民幣 6.6632 (-0.63%)",
+    "indicators": [
+      {
+        "symbol": "ES=F",
+        "name": "標普期貨",
+        "price": 7468.0,
+        "change_pct_1d": 0.17,
+        "decimals": 2,
+        "unit": "pts",
+        "last_date": "2026-12-30"
+      },
+      {
+        "symbol": "NQ=F",
+        "name": "納指期貨",
+        "price": 28143.0,
+        "change_pct_1d": 0.44,
+        "decimals": 2,
+        "unit": "pts",
+        "last_date": "2026-12-30"
+      },
+      {
+        "symbol": "^VIX",
+        "name": "VIX 恐慌指數",
+        "price": 15.55,
+        "change_pct_1d": 0.78,
+        "decimals": 2,
+        "unit": "",
+        "last_date": "2026-12-29"
+      },
+      {
+        "symbol": "^TNX",
+        "name": "美國 10Y 債息",
+        "price": 5.064,
+        "change_pct_1d": 0.56,
+        "decimals": 3,
+        "unit": "%",
+        "last_date": "2026-12-29"
+      },
+      {
+        "symbol": "CNH=X",
+        "name": "離岸人民幣 (USD/CNH)",
+        "price": 6.6632,
+        "change_pct_1d": -0.63,
+        "decimals": 4,
+        "unit": "",
+        "last_date": "2026-12-30"
+      }
+    ]
+  },
+  "indices": [
+    {
+      "symbol": "^HSI",
+      "display_symbol": "^HSI",
+      "fallback_used": false,
+      "name": "恒生指數",
+      "market": "hk",
+      "sector": "",
+      "decimals": 0,
+      "last_date": "2026-12-30",
+      "current_price": 22783.0,
+      "change_pct_1d": 1.28,
+      "change_pct_5d": 2.49,
+      "change_pct_20d": -0.08,
+      "outlook_5_10d": {
+        "bias": "區間整理",
+        "tone": "neutral",
+        "headline": "均線交織方向待明，觀察 S1 (22,500) 與 R1 (22,931) 突破方向"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 22000.0,
+          "reason": "心理整數關口 (22000.0)"
+        },
+        "s1": {
+          "price": 22500.0,
+          "reason": "心理整數關口 (22500.0)"
+        },
+        "r1": {
+          "price": 22931.0,
+          "reason": "MA50 季線 (22931.0)"
+        },
+        "r2": {
+          "price": 23208.0,
+          "reason": "2026-11-19 向下裂口上沿"
+        }
+      },
+      "rationale": [
+        "均線結構：均線交織震盪，現價 22,783 對比 MA10(22,324) / MA20(22,358) / MA50(22,931)。",
+        "動能指標：14日 RSI 報 54.2，MACD 柱狀圖 +213.902（前值 +179.586，紅柱放大（多頭動能增強）），處於近 20 日區間 93.4% 分位。",
+        "量價與關鍵位：存在 2026-11-19 未補向下裂口（阻力帶）（23,050–23,208）。"
+      ],
+      "invalidation_condition": "若日線收盤向上突破 R1（22,931）或向下跌破 S1（22,500）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
+      "metrics": {
+        "ma10": 22324.0,
+        "ma20": 22358.0,
+        "ma50": 22931.0,
+        "rsi14": 54.25,
+        "macd_hist": 213.902,
+        "macd_state": "紅柱放大（多頭動能增強）",
+        "volume_ratio": null,
+        "high_20d": 22858.0,
+        "low_20d": 21714.0,
+        "range_pos_20d_pct": 93.4,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-11-19",
+            "lower": 23050.0,
+            "upper": 23208.0
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^HSTECH",
+      "display_symbol": "3033.HK",
+      "fallback_used": true,
+      "name": "恒生科技指數",
+      "market": "hk",
+      "sector": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 3.48,
+      "change_pct_1d": 1.52,
+      "change_pct_5d": -2.08,
+      "change_pct_20d": -3.23,
+      "outlook_5_10d": {
+        "bias": "區間整理",
+        "tone": "neutral",
+        "headline": "均線交織方向待明，觀察 S1 (3.41) 與 R1 (3.50) 突破方向"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 3.36,
+          "reason": "近 20 日波段低點 (3.36)"
+        },
+        "s1": {
+          "price": 3.41,
+          "reason": "近 10 日低位 (3.41)"
+        },
+        "r1": {
+          "price": 3.5,
+          "reason": "MA10 均線 (3.5)"
+        },
+        "r2": {
+          "price": 3.54,
+          "reason": "2026-12-28 向下裂口下沿"
+        }
+      },
+      "rationale": [
+        "均線結構：承壓月季線下方（偏弱結構），現價 3.48 對比 MA10(3.50) / MA20(3.48) / MA50(3.63)。",
+        "動能指標：14日 RSI 報 45.5，MACD 柱狀圖 +0.025（前值 +0.029，紅柱收斂（多頭動能放緩）），處於近 20 日區間 49.6% 分位。",
+        "量價與關鍵位：量比 0.85x（量能平穩）；存在 2026-12-28 未補向下裂口（阻力帶）（3.54–3.55）。"
+      ],
+      "invalidation_condition": "若日線收盤向上突破 R1（3.50）或向下跌破 S1（3.41）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
+      "metrics": {
+        "ma10": 3.5,
+        "ma20": 3.48,
+        "ma50": 3.63,
+        "rsi14": 45.49,
+        "macd_hist": 0.025,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.85,
+        "high_20d": 3.59,
+        "low_20d": 3.36,
+        "range_pos_20d_pct": 49.6,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 3.54,
+            "upper": 3.55
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^GSPC",
+      "display_symbol": "^GSPC",
+      "fallback_used": false,
+      "name": "標普 500 指數",
+      "market": "us",
+      "sector": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 7393.4,
+      "change_pct_1d": -0.34,
+      "change_pct_5d": 0.6,
+      "change_pct_20d": 0.66,
+      "outlook_5_10d": {
+        "bias": "偏多震盪",
+        "tone": "bullish",
+        "headline": "站穩關鍵均線之上，短期以 S1 (7,300.00) 至 R1 (7,436.59) 震盪偏強推演"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 7200.0,
+          "reason": "心理整數關口 (7200.0)"
+        },
+        "s1": {
+          "price": 7300.0,
+          "reason": "心理整數關口 (7300.0)"
+        },
+        "r1": {
+          "price": 7436.59,
+          "reason": "近 10 日高位 (7436.59)"
+        },
+        "r2": {
+          "price": 7500.0,
+          "reason": "心理整數關口 (7500.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：均線交織震盪，現價 7,393.40 對比 MA10(7,265.44) / MA20(7,249.90) / MA50(7,393.87)。",
+        "動能指標：14日 RSI 報 54.9，MACD 柱狀圖 +91.668（前值 +97.241，紅柱收斂（多頭動能放緩）），處於近 20 日區間 92.2% 分位。",
+        "量價與關鍵位：量比 0.74x（量能萎縮）；存在 2026-12-17 未補向上裂口（支撐帶）（6,993.77–7,055.47）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（7,300.00，心理整數關口 (7300.0)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（7,200.00）。",
+      "metrics": {
+        "ma10": 7265.44,
+        "ma20": 7249.9,
+        "ma50": 7393.87,
+        "rsi14": 54.86,
+        "macd_hist": 91.668,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.74,
+        "high_20d": 7436.59,
+        "low_20d": 6885.91,
+        "range_pos_20d_pct": 92.2,
+        "unfilled_gaps": [
+          {
+            "type": "up_gap",
+            "label": "未補向上裂口（支撐帶）",
+            "date": "2026-12-17",
+            "lower": 6993.77,
+            "upper": 7055.47
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "^NDX",
+      "display_symbol": "^NDX",
+      "fallback_used": false,
+      "name": "納斯達克 100 指數",
+      "market": "us",
+      "sector": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 27755.77,
+      "change_pct_1d": -0.6,
+      "change_pct_5d": -0.51,
+      "change_pct_20d": 2.55,
+      "outlook_5_10d": {
+        "bias": "偏多延續",
+        "tone": "bullish",
+        "headline": "多頭結構完整，留意測試 R1 (28,000.00) 附近動能承接"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 27091.48,
+          "reason": "MA20 月線 (27091.48)"
+        },
+        "s1": {
+          "price": 27585.12,
+          "reason": "MA50 季線 (27585.12)"
+        },
+        "r1": {
+          "price": 28000.0,
+          "reason": "心理整數關口 (28000.0)"
+        },
+        "r2": {
+          "price": 28500.0,
+          "reason": "心理整數關口 (28500.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：站穩月季線上方（偏多結構），現價 27,755.77 對比 MA10(27,418.93) / MA20(27,091.48) / MA50(27,585.12)。",
+        "動能指標：14日 RSI 報 54.2，MACD 柱狀圖 +408.796（前值 +467.651，紅柱收斂（多頭動能放緩）），處於近 20 日區間 84.8% 分位。",
+        "量價與關鍵位：量比 0.80x（量能平穩）；存在 2026-12-17 未補向上裂口（支撐帶）（26,359.29–26,715.66）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（27,585.12，MA50 季線 (27585.12)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（27,091.48）。",
+      "metrics": {
+        "ma10": 27418.93,
+        "ma20": 27091.48,
+        "ma50": 27585.12,
+        "rsi14": 54.21,
+        "macd_hist": 408.796,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.8,
+        "high_20d": 28118.45,
+        "low_20d": 25725.86,
+        "range_pos_20d_pct": 84.8,
+        "unfilled_gaps": [
+          {
+            "type": "up_gap",
+            "label": "未補向上裂口（支撐帶）",
+            "date": "2026-12-17",
+            "lower": 26359.29,
+            "upper": 26715.66
+          }
+        ]
+      }
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "0700.HK",
+      "display_symbol": "0700.HK",
+      "fallback_used": false,
+      "name": "騰訊控股",
+      "market": "hk",
+      "sector": "互聯網科技",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 354.8,
+      "change_pct_1d": 1.9,
+      "change_pct_5d": 2.96,
+      "change_pct_20d": 1.37,
+      "outlook_5_10d": {
+        "bias": "偏多震盪",
+        "tone": "bullish",
+        "headline": "站穩關鍵均線之上，短期以 S1 (350.00) 至 R1 (360.00) 震盪偏強推演"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 340.0,
+          "reason": "心理整數關口 (340.0)"
+        },
+        "s1": {
+          "price": 350.0,
+          "reason": "心理整數關口 (350.0)"
+        },
+        "r1": {
+          "price": 360.0,
+          "reason": "心理整數關口 (360.0)"
+        },
+        "r2": {
+          "price": 367.12,
+          "reason": "MA50 季線 (367.12)"
+        }
+      },
+      "rationale": [
+        "均線結構：均線交織震盪，現價 354.80 對比 MA10(349.36) / MA20(347.21) / MA50(367.12)。",
+        "動能指標：14日 RSI 報 50.0，MACD 柱狀圖 +5.524（前值 +5.491，紅柱放大（多頭動能增強）），處於近 20 日區間 60.9% 分位。",
+        "量價與關鍵位：量比 0.67x（量能萎縮）；存在 2026-11-19 未補向下裂口（阻力帶）（368.00–370.00）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（350.00，心理整數關口 (350.0)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（340.00）。",
+      "metrics": {
+        "ma10": 349.36,
+        "ma20": 347.21,
+        "ma50": 367.12,
+        "rsi14": 49.96,
+        "macd_hist": 5.524,
+        "macd_state": "紅柱放大（多頭動能增強）",
+        "volume_ratio": 0.67,
+        "high_20d": 368.0,
+        "low_20d": 334.2,
+        "range_pos_20d_pct": 60.9,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-11-19",
+            "lower": 368.0,
+            "upper": 370.0
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "display_symbol": "9988.HK",
+      "fallback_used": false,
+      "name": "阿里巴巴-W",
+      "market": "hk",
+      "sector": "電商雲端",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 82.25,
+      "change_pct_1d": 1.67,
+      "change_pct_5d": 0.92,
+      "change_pct_20d": -5.84,
+      "outlook_5_10d": {
+        "bias": "偏空整理",
+        "tone": "bearish",
+        "headline": "受制中期均線壓力，反彈先看 R1 (83.74) 消化情況"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 75.0,
+          "reason": "心理整數關口 (75.0)"
+        },
+        "s1": {
+          "price": 80.05,
+          "reason": "近 10 日低位 (80.05)"
+        },
+        "r1": {
+          "price": 83.74,
+          "reason": "MA20 月線 (83.74)"
+        },
+        "r2": {
+          "price": 85.0,
+          "reason": "心理整數關口 (85.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：標準空頭排列 (現價 < MA10 < MA20 < MA50)，現價 82.25 對比 MA10(82.33) / MA20(83.74) / MA50(89.67)。",
+        "動能指標：14日 RSI 報 42.7，MACD 柱狀圖 +0.575（前值 +0.493，紅柱放大（多頭動能增強）），處於近 20 日區間 28.0% 分位。",
+        "量價與關鍵位：量比 0.62x（量能萎縮）。"
+      ],
+      "invalidation_condition": "若放量收盤重上 R1（83.74，MA20 月線 (83.74)）並伴隨 MACD 柱體轉強，偏空結構即告失效，上行空間重估至 R2（85.00）。",
+      "metrics": {
+        "ma10": 82.33,
+        "ma20": 83.74,
+        "ma50": 89.67,
+        "rsi14": 42.66,
+        "macd_hist": 0.575,
+        "macd_state": "紅柱放大（多頭動能增強）",
+        "volume_ratio": 0.62,
+        "high_20d": 87.9,
+        "low_20d": 80.05,
+        "range_pos_20d_pct": 28.0,
+        "unfilled_gaps": []
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "display_symbol": "3690.HK",
+      "fallback_used": false,
+      "name": "美團-W",
+      "market": "hk",
+      "sector": "本地生活",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 70.15,
+      "change_pct_1d": 1.96,
+      "change_pct_5d": 2.63,
+      "change_pct_20d": 6.05,
+      "outlook_5_10d": {
+        "bias": "偏多延續",
+        "tone": "bullish",
+        "headline": "多頭結構完整，留意測試 R1 (71.25) 附近動能承接"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 66.5,
+          "reason": "近 10 日低位 (66.5)"
+        },
+        "s1": {
+          "price": 69.31,
+          "reason": "MA10 均線 (69.31)"
+        },
+        "r1": {
+          "price": 71.25,
+          "reason": "2026-12-28 向下裂口下沿"
+        },
+        "r2": {
+          "price": 72.45,
+          "reason": "近 10 日高位 (72.45)"
+        }
+      },
+      "rationale": [
+        "均線結構：站穩月季線上方（偏多結構），現價 70.15 對比 MA10(69.31) / MA20(68.56) / MA50(69.99)。",
+        "動能指標：14日 RSI 報 52.6，MACD 柱狀圖 +0.562（前值 +0.584，紅柱收斂（多頭動能放緩）），處於近 20 日區間 68.8% 分位。",
+        "量價與關鍵位：量比 0.50x（量能萎縮）；存在 2026-12-28 未補向下裂口（阻力帶）（71.25–71.40）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（69.31，MA10 均線 (69.31)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（66.50）。",
+      "metrics": {
+        "ma10": 69.31,
+        "ma20": 68.56,
+        "ma50": 69.99,
+        "rsi14": 52.6,
+        "macd_hist": 0.562,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.5,
+        "high_20d": 73.4,
+        "low_20d": 63.0,
+        "range_pos_20d_pct": 68.8,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 71.25,
+            "upper": 71.4
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "display_symbol": "1810.HK",
+      "fallback_used": false,
+      "name": "小米集團-W",
+      "market": "hk",
+      "sector": "智能硬件與汽車",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 24.18,
+      "change_pct_1d": 0.83,
+      "change_pct_5d": -1.14,
+      "change_pct_20d": -5.77,
+      "outlook_5_10d": {
+        "bias": "偏空整理",
+        "tone": "bearish",
+        "headline": "受制中期均線壓力，反彈先看 R1 (24.42) 消化情況"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 23.56,
+          "reason": "近 20 日波段低點 (23.56)"
+        },
+        "s1": {
+          "price": 24.0,
+          "reason": "心理整數關口 (24.0)"
+        },
+        "r1": {
+          "price": 24.42,
+          "reason": "MA10 均線 (24.42)"
+        },
+        "r2": {
+          "price": 25.0,
+          "reason": "心理整數關口 (25.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：標準空頭排列 (現價 < MA10 < MA20 < MA50)，現價 24.18 對比 MA10(24.42) / MA20(24.50) / MA50(26.57)。",
+        "動能指標：14日 RSI 報 41.7，MACD 柱狀圖 +0.118（前值 +0.115，紅柱放大（多頭動能增強）），處於近 20 日區間 28.4% 分位。",
+        "量價與關鍵位：量比 0.44x（量能萎縮）；存在 2026-12-28 未補向下裂口（阻力帶）（25.04–25.22）。"
+      ],
+      "invalidation_condition": "若放量收盤重上 R1（24.42，MA10 均線 (24.42)）並伴隨 MACD 柱體轉強，偏空結構即告失效，上行空間重估至 R2（25.00）。",
+      "metrics": {
+        "ma10": 24.42,
+        "ma20": 24.5,
+        "ma50": 26.57,
+        "rsi14": 41.74,
+        "macd_hist": 0.118,
+        "macd_state": "紅柱放大（多頭動能增強）",
+        "volume_ratio": 0.44,
+        "high_20d": 25.74,
+        "low_20d": 23.56,
+        "range_pos_20d_pct": 28.4,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-11-19",
+            "lower": 29.14,
+            "upper": 29.42
+          },
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 25.04,
+            "upper": 25.22
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "992.HK",
+      "display_symbol": "0992.HK",
+      "fallback_used": true,
+      "name": "聯想集團",
+      "market": "hk",
+      "sector": "AI PC 與伺服器",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 19.66,
+      "change_pct_1d": -0.25,
+      "change_pct_5d": 8.56,
+      "change_pct_20d": 5.19,
+      "outlook_5_10d": {
+        "bias": "偏多延續",
+        "tone": "bullish",
+        "headline": "多頭結構完整，留意測試 R1 (20.00) 附近動能承接"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 18.52,
+          "reason": "MA20 月線 (18.52)"
+        },
+        "s1": {
+          "price": 19.08,
+          "reason": "MA50 季線 (19.08)"
+        },
+        "r1": {
+          "price": 20.0,
+          "reason": "心理整數關口 (20.0)"
+        },
+        "r2": {
+          "price": 21.0,
+          "reason": "心理整數關口 (21.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：站穩月季線上方（偏多結構），現價 19.66 對比 MA10(18.76) / MA20(18.52) / MA50(19.08)。",
+        "動能指標：14日 RSI 報 54.3，MACD 柱狀圖 +0.624（前值 +0.577，紅柱放大（多頭動能增強）），處於近 20 日區間 83.6% 分位。",
+        "量價與關鍵位：量比 0.32x（量能萎縮）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（19.08，MA50 季線 (19.08)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（18.52）。",
+      "metrics": {
+        "ma10": 18.76,
+        "ma20": 18.52,
+        "ma50": 19.08,
+        "rsi14": 54.26,
+        "macd_hist": 0.624,
+        "macd_state": "紅柱放大（多頭動能增強）",
+        "volume_ratio": 0.32,
+        "high_20d": 20.26,
+        "low_20d": 16.61,
+        "range_pos_20d_pct": 83.6,
+        "unfilled_gaps": []
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "display_symbol": "NVDA",
+      "fallback_used": false,
+      "name": "NVIDIA",
+      "market": "us",
+      "sector": "AI 算力晶片",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 140.11,
+      "change_pct_1d": -1.23,
+      "change_pct_5d": -0.94,
+      "change_pct_20d": -8.15,
+      "outlook_5_10d": {
+        "bias": "區間整理",
+        "tone": "neutral",
+        "headline": "均線交織方向待明，觀察 S1 (136.53) 與 R1 (145.00) 突破方向"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 130.35,
+          "reason": "2026-12-17 未補裂口上沿"
+        },
+        "s1": {
+          "price": 136.53,
+          "reason": "MA20 月線 (136.53)"
+        },
+        "r1": {
+          "price": 145.0,
+          "reason": "心理整數關口 (145.0)"
+        },
+        "r2": {
+          "price": 150.0,
+          "reason": "心理整數關口 (150.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：均線交織震盪，現價 140.11 對比 MA10(136.25) / MA20(136.53) / MA50(164.22)。",
+        "動能指標：14日 RSI 報 46.0，MACD 柱狀圖 +6.772（前值 +7.109，紅柱收斂（多頭動能放緩）），處於近 20 日區間 52.4% 分位。",
+        "量價與關鍵位：量比 0.52x（量能萎縮）；存在 2026-12-17 未補向上裂口（支撐帶）（124.44–130.35）。"
+      ],
+      "invalidation_condition": "若日線收盤向上突破 R1（145.00）或向下跌破 S1（136.53）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
+      "metrics": {
+        "ma10": 136.25,
+        "ma20": 136.53,
+        "ma50": 164.22,
+        "rsi14": 46.02,
+        "macd_hist": 6.772,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.52,
+        "high_20d": 159.98,
+        "low_20d": 118.25,
+        "range_pos_20d_pct": 52.4,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-02",
+            "lower": 153.43,
+            "upper": 155.57
+          },
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-04",
+            "lower": 145.93,
+            "upper": 146.1
+          },
+          {
+            "type": "up_gap",
+            "label": "未補向上裂口（支撐帶）",
+            "date": "2026-12-17",
+            "lower": 124.44,
+            "upper": 130.35
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SKHY",
+      "display_symbol": "SKHY",
+      "fallback_used": false,
+      "name": "SK Hynix",
+      "market": "us",
+      "sector": "HBM 儲存晶片",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 117.32,
+      "change_pct_1d": -3.42,
+      "change_pct_5d": -10.69,
+      "change_pct_20d": -7.96,
+      "outlook_5_10d": {
+        "bias": "弱勢承壓",
+        "tone": "bearish",
+        "headline": "均線與動能雙雙偏弱，防範回測 S1 (115.00) 支撐強度"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 111.16,
+          "reason": "2026-11-27 未補裂口下沿"
+        },
+        "s1": {
+          "price": 115.0,
+          "reason": "心理整數關口 (115.0)"
+        },
+        "r1": {
+          "price": 120.0,
+          "reason": "心理整數關口 (120.0)"
+        },
+        "r2": {
+          "price": 123.4,
+          "reason": "2026-12-28 向下裂口上沿"
+        }
+      },
+      "rationale": [
+        "均線結構：標準空頭排列 (現價 < MA10 < MA20 < MA50)，現價 117.32 對比 MA10(126.23) / MA20(128.21) / MA50(131.52)。",
+        "動能指標：14日 RSI 報 42.9，MACD 柱狀圖 -0.808（前值 +0.211，剛現空頭死叉），處於近 20 日區間 5.0% 分位。",
+        "量價與關鍵位：量比 1.05x（量能平穩）；存在 2026-12-28 未補向下裂口（阻力帶）（122.32–123.40）。"
+      ],
+      "invalidation_condition": "若放量收盤重上 R1（120.00，心理整數關口 (120.0)）並伴隨 MACD 柱體轉強，偏空結構即告失效，上行空間重估至 R2（123.40）。",
+      "metrics": {
+        "ma10": 126.23,
+        "ma20": 128.21,
+        "ma50": 131.52,
+        "rsi14": 42.88,
+        "macd_hist": -0.808,
+        "macd_state": "剛現空頭死叉",
+        "volume_ratio": 1.05,
+        "high_20d": 142.18,
+        "low_20d": 116.02,
+        "range_pos_20d_pct": 5.0,
+        "unfilled_gaps": [
+          {
+            "type": "up_gap",
+            "label": "未補向上裂口（支撐帶）",
+            "date": "2026-11-27",
+            "lower": 111.16,
+            "upper": 112.68
+          },
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 122.32,
+            "upper": 123.4
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "MU",
+      "display_symbol": "MU",
+      "fallback_used": false,
+      "name": "Micron Technology",
+      "market": "us",
+      "sector": "記憶體半導體",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 712.35,
+      "change_pct_1d": -4.54,
+      "change_pct_5d": -10.96,
+      "change_pct_20d": 3.17,
+      "outlook_5_10d": {
+        "bias": "區間整理",
+        "tone": "neutral",
+        "headline": "均線交織方向待明，觀察 S1 (700.00) 與 R1 (730.00) 突破方向"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 653.88,
+          "reason": "近 20 日波段低點 (653.88)"
+        },
+        "s1": {
+          "price": 700.0,
+          "reason": "心理整數關口 (700.0)"
+        },
+        "r1": {
+          "price": 730.0,
+          "reason": "心理整數關口 (730.0)"
+        },
+        "r2": {
+          "price": 755.28,
+          "reason": "2026-12-28 向下裂口上沿"
+        }
+      },
+      "rationale": [
+        "均線結構：承壓月季線下方（偏弱結構），現價 712.35 對比 MA10(777.50) / MA20(750.14) / MA50(769.21)。",
+        "動能指標：14日 RSI 報 44.7，MACD 柱狀圖 +0.688（前值 +9.877，紅柱收斂（多頭動能放緩）），處於近 20 日區間 26.2% 分位。",
+        "量價與關鍵位：量比 0.76x（量能平穩）；存在 2026-12-28 未補向下裂口（阻力帶）（752.88–755.28）。"
+      ],
+      "invalidation_condition": "若日線收盤向上突破 R1（730.00）或向下跌破 S1（700.00）且量比大於 1.3x，原區間震盪假設失效，切換至趨勢跟隨推演。",
+      "metrics": {
+        "ma10": 777.5,
+        "ma20": 750.14,
+        "ma50": 769.21,
+        "rsi14": 44.68,
+        "macd_hist": 0.688,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.76,
+        "high_20d": 877.0,
+        "low_20d": 653.88,
+        "range_pos_20d_pct": 26.2,
+        "unfilled_gaps": [
+          {
+            "type": "up_gap",
+            "label": "未補向上裂口（支撐帶）",
+            "date": "2026-11-27",
+            "lower": 604.95,
+            "upper": 607.27
+          },
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 752.88,
+            "upper": 755.28
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "display_symbol": "TSLA",
+      "fallback_used": false,
+      "name": "Tesla",
+      "market": "us",
+      "sector": "電動車與自動駕駛",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 384.24,
+      "change_pct_1d": -0.41,
+      "change_pct_5d": -1.86,
+      "change_pct_20d": -7.13,
+      "outlook_5_10d": {
+        "bias": "偏多延續",
+        "tone": "bullish",
+        "headline": "多頭結構完整，留意測試 R1 (390.00) 附近動能承接"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 370.0,
+          "reason": "心理整數關口 (370.0)"
+        },
+        "s1": {
+          "price": 380.0,
+          "reason": "心理整數關口 (380.0)"
+        },
+        "r1": {
+          "price": 390.0,
+          "reason": "心理整數關口 (390.0)"
+        },
+        "r2": {
+          "price": 400.0,
+          "reason": "心理整數關口 (400.0)"
+        }
+      },
+      "rationale": [
+        "均線結構：站穩月季線上方（偏多結構），現價 384.24 對比 MA10(384.04) / MA20(383.32) / MA50(384.03)。",
+        "動能指標：14日 RSI 報 51.0，MACD 柱狀圖 +3.321（前值 +4.346，紅柱收斂（多頭動能放緩）），處於近 20 日區間 46.8% 分位。",
+        "量價與關鍵位：量比 0.47x（量能萎縮）；存在 2026-12-28 未補向下裂口（阻力帶）（391.25–393.00）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（380.00，心理整數關口 (380.0)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（370.00）。",
+      "metrics": {
+        "ma10": 384.04,
+        "ma20": 383.32,
+        "ma50": 384.03,
+        "rsi14": 51.03,
+        "macd_hist": 3.321,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.47,
+        "high_20d": 430.5,
+        "low_20d": 343.6,
+        "range_pos_20d_pct": 46.8,
+        "unfilled_gaps": [
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-07",
+            "lower": 406.2,
+            "upper": 408.35
+          },
+          {
+            "type": "down_gap",
+            "label": "未補向下裂口（阻力帶）",
+            "date": "2026-12-28",
+            "lower": 391.25,
+            "upper": 393.0
+          }
+        ]
+      }
+    },
+    {
+      "symbol": "SPCX",
+      "display_symbol": "SPCX",
+      "fallback_used": false,
+      "name": "SPAC ETF (SPCX)",
+      "market": "us",
+      "sector": "美股主題 ETF",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 154.5,
+      "change_pct_1d": 0.02,
+      "change_pct_5d": 1.8,
+      "change_pct_20d": 12.02,
+      "outlook_5_10d": {
+        "bias": "偏多延續",
+        "tone": "bullish",
+        "headline": "多頭結構完整，留意測試 R1 (159.90) 附近動能承接"
+      },
+      "key_levels": {
+        "s2": {
+          "price": 145.22,
+          "reason": "MA20 月線 (145.22)"
+        },
+        "s1": {
+          "price": 152.4,
+          "reason": "MA10 均線 (152.4)"
+        },
+        "r1": {
+          "price": 159.9,
+          "reason": "近 10 日高位 (159.9)"
+        },
+        "r2": {
+          "price": 168.29,
+          "reason": "2.4x ATR14 延伸阻力測算"
+        }
+      },
+      "rationale": [
+        "均線結構：標準多頭排列 (現價 > MA10 > MA20 > MA50)，現價 154.50 對比 MA10(152.40) / MA20(145.22) / MA50(141.87)。",
+        "動能指標：14日 RSI 報 61.5，MACD 柱狀圖 +2.434（前值 +2.919，紅柱收斂（多頭動能放緩）），處於近 20 日區間 83.6% 分位。",
+        "量價與關鍵位：量比 0.76x（量能平穩）。"
+      ],
+      "invalidation_condition": "若日線收盤有效跌破 S1（152.40，MA10 均線 (152.4)）且 RSI(14) 跌穿 45，偏多推演即告失效，需下修評估至 S2（145.22）。",
+      "metrics": {
+        "ma10": 152.4,
+        "ma20": 145.22,
+        "ma50": 141.87,
+        "rsi14": 61.5,
+        "macd_hist": 2.434,
+        "macd_state": "紅柱收斂（多頭動能放緩）",
+        "volume_ratio": 0.76,
+        "high_20d": 159.9,
+        "low_20d": 126.88,
+        "range_pos_20d_pct": 83.6,
+        "unfilled_gaps": []
+      }
+    }
+  ]
+}

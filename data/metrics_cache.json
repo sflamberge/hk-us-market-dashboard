@@ -1,0 +1,1379 @@
+{
+  "schema_version": "1.0",
+  "updated_at_hkt": "2026-12-30 14:02 HKT",
+  "updated_at_iso": "2026-12-30T14:02:39.603248+08:00",
+  "market_scope": "all",
+  "macro": [
+    {
+      "symbol": "ES=F",
+      "resolved_symbol": "ES=F",
+      "fallback_used": false,
+      "name": "標普期貨",
+      "market": "us",
+      "sector": "",
+      "unit": "pts",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 7468.0,
+      "prev_close": 7455.0,
+      "change_pct_1d": 0.17,
+      "change_pct_5d": 1.14,
+      "change_pct_20d": 0.71,
+      "ma10": 7352.08,
+      "ma20": 7271.28,
+      "ma50": 7412.33,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 57.12,
+      "macd": {
+        "dif": 24.356,
+        "dea": -26.058,
+        "histogram": 100.828,
+        "prev_histogram": 108.07,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.03,
+      "atr14": 126.18,
+      "high_20d": 7499.75,
+      "low_20d": 6862.25,
+      "range_pos_20d_pct": 95.0,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-21",
+          "lower": 7215.06,
+          "upper": 7344.25
+        }
+      ],
+      "psychological_levels": {
+        "step": 100.0,
+        "below": [
+          7400.0,
+          7300.0
+        ],
+        "above": [
+          7500.0,
+          7600.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 7352.08,
+          "reason": "MA10 均線 (7352.08)"
+        },
+        "s1": {
+          "price": 7412.33,
+          "reason": "MA50 季線 (7412.33)"
+        },
+        "r1": {
+          "price": 7499.75,
+          "reason": "近 10 日高位 (7499.75)"
+        },
+        "r2": {
+          "price": 7600.0,
+          "reason": "心理整數關口 (7600.0)"
+        }
+      }
+    },
+    {
+      "symbol": "NQ=F",
+      "resolved_symbol": "NQ=F",
+      "fallback_used": false,
+      "name": "納指期貨",
+      "market": "us",
+      "sector": "",
+      "unit": "pts",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 28143.0,
+      "prev_close": 28020.75,
+      "change_pct_1d": 0.44,
+      "change_pct_5d": 1.18,
+      "change_pct_20d": 2.1,
+      "ma10": 27776.09,
+      "ma20": 27196.57,
+      "ma50": 27653.27,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 56.57,
+      "macd": {
+        "dif": 199.959,
+        "dea": -17.643,
+        "histogram": 435.203,
+        "prev_histogram": 481.957,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.08,
+      "atr14": 664.74,
+      "high_20d": 28389.5,
+      "low_20d": 25550.0,
+      "range_pos_20d_pct": 91.3,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-21",
+          "lower": 27375.0,
+          "upper": 27577.75
+        }
+      ],
+      "psychological_levels": {
+        "step": 500.0,
+        "below": [
+          28000.0,
+          27500.0
+        ],
+        "above": [
+          28500.0,
+          29000.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 27375.0,
+          "reason": "2026-12-21 未補裂口下沿"
+        },
+        "s1": {
+          "price": 27776.09,
+          "reason": "MA10 均線 (27776.09)"
+        },
+        "r1": {
+          "price": 28389.5,
+          "reason": "近 10 日高位 (28389.5)"
+        },
+        "r2": {
+          "price": 29000.0,
+          "reason": "心理整數關口 (29000.0)"
+        }
+      }
+    },
+    {
+      "symbol": "^VIX",
+      "resolved_symbol": "^VIX",
+      "fallback_used": false,
+      "name": "VIX 恐慌指數",
+      "market": "us",
+      "sector": "",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 15.55,
+      "prev_close": 15.43,
+      "change_pct_1d": 0.78,
+      "change_pct_5d": -8.53,
+      "change_pct_20d": -29.19,
+      "ma10": 18.28,
+      "ma20": 20.02,
+      "ma50": 21.21,
+      "ma_structure": "標準空頭排列 (現價 < MA10 < MA20 < MA50)",
+      "rsi14": 40.26,
+      "macd": {
+        "dif": -1.814,
+        "dea": -0.956,
+        "histogram": -1.717,
+        "prev_histogram": -1.911,
+        "state": "綠柱收窄（空頭壓力減弱）"
+      },
+      "volume_ratio": null,
+      "atr14": 2.79,
+      "high_20d": 27.95,
+      "low_20d": 14.69,
+      "range_pos_20d_pct": 6.5,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-17",
+          "lower": 22.76,
+          "upper": 23.23
+        }
+      ],
+      "psychological_levels": {
+        "step": 1.0,
+        "below": [
+          15.0,
+          14.0
+        ],
+        "above": [
+          16.0,
+          17.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 11.07,
+          "reason": "2.4x ATR14 深層緩衝支撐"
+        },
+        "s1": {
+          "price": 14.69,
+          "reason": "近 10 日低位 (14.69)"
+        },
+        "r1": {
+          "price": 17.0,
+          "reason": "心理整數關口 (17.0)"
+        },
+        "r2": {
+          "price": 18.28,
+          "reason": "MA10 均線 (18.28)"
+        }
+      }
+    },
+    {
+      "symbol": "^TNX",
+      "resolved_symbol": "^TNX",
+      "fallback_used": false,
+      "name": "美國 10Y 債息",
+      "market": "us",
+      "sector": "",
+      "unit": "%",
+      "decimals": 3,
+      "last_date": "2026-12-29",
+      "current_price": 5.064,
+      "prev_close": 5.036,
+      "change_pct_1d": 0.56,
+      "change_pct_5d": 1.08,
+      "change_pct_20d": 2.86,
+      "ma10": 4.986,
+      "ma20": 4.985,
+      "ma50": 4.986,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 59.56,
+      "macd": {
+        "dif": 0.012,
+        "dea": -0.004,
+        "histogram": 0.032,
+        "prev_histogram": 0.029,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": null,
+      "atr14": 0.053,
+      "high_20d": 5.097,
+      "low_20d": 4.823,
+      "range_pos_20d_pct": 88.0,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-17",
+          "lower": 4.911,
+          "upper": 4.939
+        }
+      ],
+      "psychological_levels": {
+        "step": 0.5,
+        "below": [
+          5.0,
+          4.5
+        ],
+        "above": [
+          5.5,
+          6.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 4.939,
+          "reason": "2026-12-17 未補裂口上沿"
+        },
+        "s1": {
+          "price": 5.0,
+          "reason": "心理整數關口 (5.0)"
+        },
+        "r1": {
+          "price": 5.097,
+          "reason": "近 20 日波段高點 (5.097)"
+        },
+        "r2": {
+          "price": 5.5,
+          "reason": "心理整數關口 (5.5)"
+        }
+      }
+    },
+    {
+      "symbol": "CNH=X",
+      "resolved_symbol": "CNY=X",
+      "fallback_used": true,
+      "name": "離岸人民幣 (USD/CNH)",
+      "market": "hk",
+      "sector": "",
+      "unit": "",
+      "decimals": 4,
+      "last_date": "2026-12-30",
+      "current_price": 6.6632,
+      "prev_close": 6.7052,
+      "change_pct_1d": -0.63,
+      "change_pct_5d": -0.63,
+      "change_pct_20d": -0.01,
+      "ma10": 6.7011,
+      "ma20": 6.6857,
+      "ma50": 6.6757,
+      "ma_structure": "承壓月季線下方（偏弱結構）",
+      "rsi14": 35.27,
+      "macd": {
+        "dif": 0.006,
+        "dea": 0.007,
+        "histogram": -0.002,
+        "prev_histogram": 0.005,
+        "state": "剛現空頭死叉"
+      },
+      "volume_ratio": null,
+      "atr14": 0.0068,
+      "high_20d": 6.711,
+      "low_20d": 6.6539,
+      "range_pos_20d_pct": 16.3,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-30",
+          "lower": 6.6718,
+          "upper": 6.7052
+        }
+      ],
+      "psychological_levels": {
+        "step": 0.5,
+        "below": [
+          6.5,
+          6.0
+        ],
+        "above": [
+          7.0,
+          7.5
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 6.0,
+          "reason": "心理整數關口 (6.0)"
+        },
+        "s1": {
+          "price": 6.5,
+          "reason": "心理整數關口 (6.5)"
+        },
+        "r1": {
+          "price": 6.7011,
+          "reason": "MA10 均線 (6.7011)"
+        },
+        "r2": {
+          "price": 7.0,
+          "reason": "心理整數關口 (7.0)"
+        }
+      }
+    }
+  ],
+  "indices": [
+    {
+      "symbol": "^HSI",
+      "resolved_symbol": "^HSI",
+      "fallback_used": false,
+      "name": "恒生指數",
+      "market": "hk",
+      "sector": "",
+      "unit": "",
+      "decimals": 0,
+      "last_date": "2026-12-30",
+      "current_price": 22783.0,
+      "prev_close": 22496.0,
+      "change_pct_1d": 1.28,
+      "change_pct_5d": 2.49,
+      "change_pct_20d": -0.08,
+      "ma10": 22324.0,
+      "ma20": 22358.0,
+      "ma50": 22931.0,
+      "ma_structure": "均線交織震盪",
+      "rsi14": 54.25,
+      "macd": {
+        "dif": -113.892,
+        "dea": -220.843,
+        "histogram": 213.902,
+        "prev_histogram": 179.586,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": null,
+      "atr14": 317.0,
+      "high_20d": 22858.0,
+      "low_20d": 21714.0,
+      "range_pos_20d_pct": 93.4,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-11-19",
+          "lower": 23050.0,
+          "upper": 23208.0
+        }
+      ],
+      "psychological_levels": {
+        "step": 500.0,
+        "below": [
+          22500.0,
+          22000.0
+        ],
+        "above": [
+          23000.0,
+          23500.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 22000.0,
+          "reason": "心理整數關口 (22000.0)"
+        },
+        "s1": {
+          "price": 22500.0,
+          "reason": "心理整數關口 (22500.0)"
+        },
+        "r1": {
+          "price": 22931.0,
+          "reason": "MA50 季線 (22931.0)"
+        },
+        "r2": {
+          "price": 23208.0,
+          "reason": "2026-11-19 向下裂口上沿"
+        }
+      }
+    },
+    {
+      "symbol": "^HSTECH",
+      "resolved_symbol": "3033.HK",
+      "fallback_used": true,
+      "name": "恒生科技指數",
+      "market": "hk",
+      "sector": "",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 3.48,
+      "prev_close": 3.42,
+      "change_pct_1d": 1.52,
+      "change_pct_5d": -2.08,
+      "change_pct_20d": -3.23,
+      "ma10": 3.5,
+      "ma20": 3.48,
+      "ma50": 3.63,
+      "ma_structure": "承壓月季線下方（偏弱結構）",
+      "rsi14": 45.49,
+      "macd": {
+        "dif": -0.038,
+        "dea": -0.051,
+        "histogram": 0.025,
+        "prev_histogram": 0.029,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.85,
+      "atr14": 0.08,
+      "high_20d": 3.59,
+      "low_20d": 3.36,
+      "range_pos_20d_pct": 49.6,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 3.54,
+          "upper": 3.55
+        }
+      ],
+      "psychological_levels": {
+        "step": 0.5,
+        "below": [
+          3.0,
+          2.5
+        ],
+        "above": [
+          3.5,
+          4.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 3.36,
+          "reason": "近 20 日波段低點 (3.36)"
+        },
+        "s1": {
+          "price": 3.41,
+          "reason": "近 10 日低位 (3.41)"
+        },
+        "r1": {
+          "price": 3.5,
+          "reason": "MA10 均線 (3.5)"
+        },
+        "r2": {
+          "price": 3.54,
+          "reason": "2026-12-28 向下裂口下沿"
+        }
+      }
+    },
+    {
+      "symbol": "^GSPC",
+      "resolved_symbol": "^GSPC",
+      "fallback_used": false,
+      "name": "標普 500 指數",
+      "market": "us",
+      "sector": "",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 7393.4,
+      "prev_close": 7418.97,
+      "change_pct_1d": -0.34,
+      "change_pct_5d": 0.6,
+      "change_pct_20d": 0.66,
+      "ma10": 7265.44,
+      "ma20": 7249.9,
+      "ma50": 7393.87,
+      "ma_structure": "均線交織震盪",
+      "rsi14": 54.86,
+      "macd": {
+        "dif": 4.85,
+        "dea": -40.984,
+        "histogram": 91.668,
+        "prev_histogram": 97.241,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.74,
+      "atr14": 111.73,
+      "high_20d": 7436.59,
+      "low_20d": 6885.91,
+      "range_pos_20d_pct": 92.2,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-17",
+          "lower": 6993.77,
+          "upper": 7055.47
+        }
+      ],
+      "psychological_levels": {
+        "step": 100.0,
+        "below": [
+          7300.0,
+          7200.0
+        ],
+        "above": [
+          7500.0,
+          7600.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 7200.0,
+          "reason": "心理整數關口 (7200.0)"
+        },
+        "s1": {
+          "price": 7300.0,
+          "reason": "心理整數關口 (7300.0)"
+        },
+        "r1": {
+          "price": 7436.59,
+          "reason": "近 10 日高位 (7436.59)"
+        },
+        "r2": {
+          "price": 7500.0,
+          "reason": "心理整數關口 (7500.0)"
+        }
+      }
+    },
+    {
+      "symbol": "^NDX",
+      "resolved_symbol": "^NDX",
+      "fallback_used": false,
+      "name": "納斯達克 100 指數",
+      "market": "us",
+      "sector": "",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 27755.77,
+      "prev_close": 27924.63,
+      "change_pct_1d": -0.6,
+      "change_pct_5d": -0.51,
+      "change_pct_20d": 2.55,
+      "ma10": 27418.93,
+      "ma20": 27091.48,
+      "ma50": 27585.12,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 54.21,
+      "macd": {
+        "dif": 124.849,
+        "dea": -79.549,
+        "histogram": 408.796,
+        "prev_histogram": 467.651,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.8,
+      "atr14": 578.28,
+      "high_20d": 28118.45,
+      "low_20d": 25725.86,
+      "range_pos_20d_pct": 84.8,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-17",
+          "lower": 26359.29,
+          "upper": 26715.66
+        }
+      ],
+      "psychological_levels": {
+        "step": 500.0,
+        "below": [
+          27500.0,
+          27000.0
+        ],
+        "above": [
+          28000.0,
+          28500.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 27091.48,
+          "reason": "MA20 月線 (27091.48)"
+        },
+        "s1": {
+          "price": 27585.12,
+          "reason": "MA50 季線 (27585.12)"
+        },
+        "r1": {
+          "price": 28000.0,
+          "reason": "心理整數關口 (28000.0)"
+        },
+        "r2": {
+          "price": 28500.0,
+          "reason": "心理整數關口 (28500.0)"
+        }
+      }
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "0700.HK",
+      "resolved_symbol": "0700.HK",
+      "fallback_used": false,
+      "name": "騰訊控股",
+      "market": "hk",
+      "sector": "互聯網科技",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 354.8,
+      "prev_close": 348.2,
+      "change_pct_1d": 1.9,
+      "change_pct_5d": 2.96,
+      "change_pct_20d": 1.37,
+      "ma10": 349.36,
+      "ma20": 347.21,
+      "ma50": 367.12,
+      "ma_structure": "均線交織震盪",
+      "rsi14": 49.96,
+      "macd": {
+        "dif": -3.588,
+        "dea": -6.351,
+        "histogram": 5.524,
+        "prev_histogram": 5.491,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": 0.67,
+      "atr14": 9.43,
+      "high_20d": 368.0,
+      "low_20d": 334.2,
+      "range_pos_20d_pct": 60.9,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-11-19",
+          "lower": 368.0,
+          "upper": 370.0
+        }
+      ],
+      "psychological_levels": {
+        "step": 10.0,
+        "below": [
+          350.0,
+          340.0
+        ],
+        "above": [
+          360.0,
+          370.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 340.0,
+          "reason": "心理整數關口 (340.0)"
+        },
+        "s1": {
+          "price": 350.0,
+          "reason": "心理整數關口 (350.0)"
+        },
+        "r1": {
+          "price": 360.0,
+          "reason": "心理整數關口 (360.0)"
+        },
+        "r2": {
+          "price": 367.12,
+          "reason": "MA50 季線 (367.12)"
+        }
+      }
+    },
+    {
+      "symbol": "9988.HK",
+      "resolved_symbol": "9988.HK",
+      "fallback_used": false,
+      "name": "阿里巴巴-W",
+      "market": "hk",
+      "sector": "電商雲端",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 82.25,
+      "prev_close": 80.9,
+      "change_pct_1d": 1.67,
+      "change_pct_5d": 0.92,
+      "change_pct_20d": -5.84,
+      "ma10": 82.33,
+      "ma20": 83.74,
+      "ma50": 89.67,
+      "ma_structure": "標準空頭排列 (現價 < MA10 < MA20 < MA50)",
+      "rsi14": 42.66,
+      "macd": {
+        "dif": -2.138,
+        "dea": -2.426,
+        "histogram": 0.575,
+        "prev_histogram": 0.493,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": 0.62,
+      "atr14": 2.45,
+      "high_20d": 87.9,
+      "low_20d": 80.05,
+      "range_pos_20d_pct": 28.0,
+      "unfilled_gaps": [],
+      "psychological_levels": {
+        "step": 5.0,
+        "below": [
+          80.0,
+          75.0
+        ],
+        "above": [
+          85.0,
+          90.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 75.0,
+          "reason": "心理整數關口 (75.0)"
+        },
+        "s1": {
+          "price": 80.05,
+          "reason": "近 10 日低位 (80.05)"
+        },
+        "r1": {
+          "price": 83.74,
+          "reason": "MA20 月線 (83.74)"
+        },
+        "r2": {
+          "price": 85.0,
+          "reason": "心理整數關口 (85.0)"
+        }
+      }
+    },
+    {
+      "symbol": "3690.HK",
+      "resolved_symbol": "3690.HK",
+      "fallback_used": false,
+      "name": "美團-W",
+      "market": "hk",
+      "sector": "本地生活",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 70.15,
+      "prev_close": 68.8,
+      "change_pct_1d": 1.96,
+      "change_pct_5d": 2.63,
+      "change_pct_20d": 6.05,
+      "ma10": 69.31,
+      "ma20": 68.56,
+      "ma50": 69.99,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 52.6,
+      "macd": {
+        "dif": 0.22,
+        "dea": -0.061,
+        "histogram": 0.562,
+        "prev_histogram": 0.584,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.5,
+      "atr14": 2.51,
+      "high_20d": 73.4,
+      "low_20d": 63.0,
+      "range_pos_20d_pct": 68.8,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 71.25,
+          "upper": 71.4
+        }
+      ],
+      "psychological_levels": {
+        "step": 5.0,
+        "below": [
+          70.0,
+          65.0
+        ],
+        "above": [
+          75.0,
+          80.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 66.5,
+          "reason": "近 10 日低位 (66.5)"
+        },
+        "s1": {
+          "price": 69.31,
+          "reason": "MA10 均線 (69.31)"
+        },
+        "r1": {
+          "price": 71.25,
+          "reason": "2026-12-28 向下裂口下沿"
+        },
+        "r2": {
+          "price": 72.45,
+          "reason": "近 10 日高位 (72.45)"
+        }
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "resolved_symbol": "1810.HK",
+      "fallback_used": false,
+      "name": "小米集團-W",
+      "market": "hk",
+      "sector": "智能硬件與汽車",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 24.18,
+      "prev_close": 23.98,
+      "change_pct_1d": 0.83,
+      "change_pct_5d": -1.14,
+      "change_pct_20d": -5.77,
+      "ma10": 24.42,
+      "ma20": 24.5,
+      "ma50": 26.57,
+      "ma_structure": "標準空頭排列 (現價 < MA10 < MA20 < MA50)",
+      "rsi14": 41.74,
+      "macd": {
+        "dif": -0.631,
+        "dea": -0.69,
+        "histogram": 0.118,
+        "prev_histogram": 0.115,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": 0.44,
+      "atr14": 0.71,
+      "high_20d": 25.74,
+      "low_20d": 23.56,
+      "range_pos_20d_pct": 28.4,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-11-19",
+          "lower": 29.14,
+          "upper": 29.42
+        },
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 25.04,
+          "upper": 25.22
+        }
+      ],
+      "psychological_levels": {
+        "step": 1.0,
+        "below": [
+          24.0,
+          23.0
+        ],
+        "above": [
+          25.0,
+          26.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 23.56,
+          "reason": "近 20 日波段低點 (23.56)"
+        },
+        "s1": {
+          "price": 24.0,
+          "reason": "心理整數關口 (24.0)"
+        },
+        "r1": {
+          "price": 24.42,
+          "reason": "MA10 均線 (24.42)"
+        },
+        "r2": {
+          "price": 25.0,
+          "reason": "心理整數關口 (25.0)"
+        }
+      }
+    },
+    {
+      "symbol": "992.HK",
+      "resolved_symbol": "0992.HK",
+      "fallback_used": true,
+      "name": "聯想集團",
+      "market": "hk",
+      "sector": "AI PC 與伺服器",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-30",
+      "current_price": 19.66,
+      "prev_close": 19.71,
+      "change_pct_1d": -0.25,
+      "change_pct_5d": 8.56,
+      "change_pct_20d": 5.19,
+      "ma10": 18.76,
+      "ma20": 18.52,
+      "ma50": 19.08,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 54.26,
+      "macd": {
+        "dif": -0.106,
+        "dea": -0.418,
+        "histogram": 0.624,
+        "prev_histogram": 0.577,
+        "state": "紅柱放大（多頭動能增強）"
+      },
+      "volume_ratio": 0.32,
+      "atr14": 0.94,
+      "high_20d": 20.26,
+      "low_20d": 16.61,
+      "range_pos_20d_pct": 83.6,
+      "unfilled_gaps": [],
+      "psychological_levels": {
+        "step": 1.0,
+        "below": [
+          19.0,
+          18.0
+        ],
+        "above": [
+          20.0,
+          21.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 18.52,
+          "reason": "MA20 月線 (18.52)"
+        },
+        "s1": {
+          "price": 19.08,
+          "reason": "MA50 季線 (19.08)"
+        },
+        "r1": {
+          "price": 20.0,
+          "reason": "心理整數關口 (20.0)"
+        },
+        "r2": {
+          "price": 21.0,
+          "reason": "心理整數關口 (21.0)"
+        }
+      }
+    },
+    {
+      "symbol": "NVDA",
+      "resolved_symbol": "NVDA",
+      "fallback_used": false,
+      "name": "NVIDIA",
+      "market": "us",
+      "sector": "AI 算力晶片",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 140.11,
+      "prev_close": 141.85,
+      "change_pct_1d": -1.23,
+      "change_pct_5d": -0.94,
+      "change_pct_20d": -8.15,
+      "ma10": 136.25,
+      "ma20": 136.53,
+      "ma50": 164.22,
+      "ma_structure": "均線交織震盪",
+      "rsi14": 46.02,
+      "macd": {
+        "dif": -6.064,
+        "dea": -9.45,
+        "histogram": 6.772,
+        "prev_histogram": 7.109,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.52,
+      "atr14": 6.48,
+      "high_20d": 159.98,
+      "low_20d": 118.25,
+      "range_pos_20d_pct": 52.4,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-02",
+          "lower": 153.43,
+          "upper": 155.57
+        },
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-04",
+          "lower": 145.93,
+          "upper": 146.1
+        },
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-17",
+          "lower": 124.44,
+          "upper": 130.35
+        }
+      ],
+      "psychological_levels": {
+        "step": 5.0,
+        "below": [
+          135.0,
+          130.0
+        ],
+        "above": [
+          145.0,
+          150.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 130.35,
+          "reason": "2026-12-17 未補裂口上沿"
+        },
+        "s1": {
+          "price": 136.53,
+          "reason": "MA20 月線 (136.53)"
+        },
+        "r1": {
+          "price": 145.0,
+          "reason": "心理整數關口 (145.0)"
+        },
+        "r2": {
+          "price": 150.0,
+          "reason": "心理整數關口 (150.0)"
+        }
+      }
+    },
+    {
+      "symbol": "SKHY",
+      "resolved_symbol": "SKHY",
+      "fallback_used": false,
+      "name": "SK Hynix",
+      "market": "us",
+      "sector": "HBM 儲存晶片",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 117.32,
+      "prev_close": 121.48,
+      "change_pct_1d": -3.42,
+      "change_pct_5d": -10.69,
+      "change_pct_20d": -7.96,
+      "ma10": 126.23,
+      "ma20": 128.21,
+      "ma50": 131.52,
+      "ma_structure": "標準空頭排列 (現價 < MA10 < MA20 < MA50)",
+      "rsi14": 42.88,
+      "macd": {
+        "dif": -2.54,
+        "dea": -2.136,
+        "histogram": -0.808,
+        "prev_histogram": 0.211,
+        "state": "剛現空頭死叉"
+      },
+      "volume_ratio": 1.05,
+      "atr14": 7.38,
+      "high_20d": 142.18,
+      "low_20d": 116.02,
+      "range_pos_20d_pct": 5.0,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-11-27",
+          "lower": 111.16,
+          "upper": 112.68
+        },
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 122.32,
+          "upper": 123.4
+        }
+      ],
+      "psychological_levels": {
+        "step": 5.0,
+        "below": [
+          115.0,
+          110.0
+        ],
+        "above": [
+          120.0,
+          125.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 111.16,
+          "reason": "2026-11-27 未補裂口下沿"
+        },
+        "s1": {
+          "price": 115.0,
+          "reason": "心理整數關口 (115.0)"
+        },
+        "r1": {
+          "price": 120.0,
+          "reason": "心理整數關口 (120.0)"
+        },
+        "r2": {
+          "price": 123.4,
+          "reason": "2026-12-28 向下裂口上沿"
+        }
+      }
+    },
+    {
+      "symbol": "MU",
+      "resolved_symbol": "MU",
+      "fallback_used": false,
+      "name": "Micron Technology",
+      "market": "us",
+      "sector": "記憶體半導體",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 712.35,
+      "prev_close": 746.26,
+      "change_pct_1d": -4.54,
+      "change_pct_5d": -10.96,
+      "change_pct_20d": 3.17,
+      "ma10": 777.5,
+      "ma20": 750.14,
+      "ma50": 769.21,
+      "ma_structure": "承壓月季線下方（偏弱結構）",
+      "rsi14": 44.68,
+      "macd": {
+        "dif": 0.463,
+        "dea": 0.119,
+        "histogram": 0.688,
+        "prev_histogram": 9.877,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.76,
+      "atr14": 53.43,
+      "high_20d": 877.0,
+      "low_20d": 653.88,
+      "range_pos_20d_pct": 26.2,
+      "unfilled_gaps": [
+        {
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-11-27",
+          "lower": 604.95,
+          "upper": 607.27
+        },
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 752.88,
+          "upper": 755.28
+        }
+      ],
+      "psychological_levels": {
+        "step": 10.0,
+        "below": [
+          710.0,
+          700.0
+        ],
+        "above": [
+          720.0,
+          730.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 653.88,
+          "reason": "近 20 日波段低點 (653.88)"
+        },
+        "s1": {
+          "price": 700.0,
+          "reason": "心理整數關口 (700.0)"
+        },
+        "r1": {
+          "price": 730.0,
+          "reason": "心理整數關口 (730.0)"
+        },
+        "r2": {
+          "price": 755.28,
+          "reason": "2026-12-28 向下裂口上沿"
+        }
+      }
+    },
+    {
+      "symbol": "TSLA",
+      "resolved_symbol": "TSLA",
+      "fallback_used": false,
+      "name": "Tesla",
+      "market": "us",
+      "sector": "電動車與自動駕駛",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 384.24,
+      "prev_close": 385.83,
+      "change_pct_1d": -0.41,
+      "change_pct_5d": -1.86,
+      "change_pct_20d": -7.13,
+      "ma10": 384.04,
+      "ma20": 383.32,
+      "ma50": 384.03,
+      "ma_structure": "站穩月季線上方（偏多結構）",
+      "rsi14": 51.03,
+      "macd": {
+        "dif": 1.367,
+        "dea": -0.294,
+        "histogram": 3.321,
+        "prev_histogram": 4.346,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.47,
+      "atr14": 13.72,
+      "high_20d": 430.5,
+      "low_20d": 343.6,
+      "range_pos_20d_pct": 46.8,
+      "unfilled_gaps": [
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-07",
+          "lower": 406.2,
+          "upper": 408.35
+        },
+        {
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2026-12-28",
+          "lower": 391.25,
+          "upper": 393.0
+        }
+      ],
+      "psychological_levels": {
+        "step": 10.0,
+        "below": [
+          380.0,
+          370.0
+        ],
+        "above": [
+          390.0,
+          400.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 370.0,
+          "reason": "心理整數關口 (370.0)"
+        },
+        "s1": {
+          "price": 380.0,
+          "reason": "心理整數關口 (380.0)"
+        },
+        "r1": {
+          "price": 390.0,
+          "reason": "心理整數關口 (390.0)"
+        },
+        "r2": {
+          "price": 400.0,
+          "reason": "心理整數關口 (400.0)"
+        }
+      }
+    },
+    {
+      "symbol": "SPCX",
+      "resolved_symbol": "SPCX",
+      "fallback_used": false,
+      "name": "SPAC ETF (SPCX)",
+      "market": "us",
+      "sector": "美股主題 ETF",
+      "unit": "",
+      "decimals": 2,
+      "last_date": "2026-12-29",
+      "current_price": 154.5,
+      "prev_close": 154.47,
+      "change_pct_1d": 0.02,
+      "change_pct_5d": 1.8,
+      "change_pct_20d": 12.02,
+      "ma10": 152.4,
+      "ma20": 145.22,
+      "ma50": 141.87,
+      "ma_structure": "標準多頭排列 (現價 > MA10 > MA20 > MA50)",
+      "rsi14": 61.5,
+      "macd": {
+        "dif": 4.299,
+        "dea": 3.082,
+        "histogram": 2.434,
+        "prev_histogram": 2.919,
+        "state": "紅柱收斂（多頭動能放緩）"
+      },
+      "volume_ratio": 0.76,
+      "atr14": 6.46,
+      "high_20d": 159.9,
+      "low_20d": 126.88,
+      "range_pos_20d_pct": 83.6,
+      "unfilled_gaps": [],
+      "psychological_levels": {
+        "step": 5.0,
+        "below": [
+          150.0,
+          145.0
+        ],
+        "above": [
+          155.0,
+          160.0
+        ]
+      },
+      "candidate_levels": {
+        "s2": {
+          "price": 145.22,
+          "reason": "MA20 月線 (145.22)"
+        },
+        "s1": {
+          "price": 152.4,
+          "reason": "MA10 均線 (152.4)"
+        },
+        "r1": {
+          "price": 159.9,
+          "reason": "近 10 日高位 (159.9)"
+        },
+        "r2": {
+          "price": 168.29,
+          "reason": "2.4x ATR14 延伸阻力測算"
+        }
+      }
+    }
+  ]
+}

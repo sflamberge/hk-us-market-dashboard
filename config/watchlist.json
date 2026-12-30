@@ -1,0 +1,58 @@
+{
+  "hk": [
+    {
+      "symbol": "0700.HK",
+      "name": "騰訊控股",
+      "sector": "互聯網科技"
+    },
+    {
+      "symbol": "9988.HK",
+      "name": "阿里巴巴-W",
+      "sector": "電商雲端"
+    },
+    {
+      "symbol": "3690.HK",
+      "name": "美團-W",
+      "sector": "本地生活"
+    },
+    {
+      "symbol": "1810.HK",
+      "name": "小米集團-W",
+      "sector": "智能硬件與汽車"
+    },
+    {
+      "symbol": "992.HK",
+      "name": "聯想集團",
+      "sector": "AI PC 與伺服器",
+      "fallbacks": ["0992.HK"]
+    }
+  ],
+  "us": [
+    {
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "sector": "AI 算力晶片"
+    },
+    {
+      "symbol": "SKHY",
+      "name": "SK Hynix",
+      "sector": "HBM 儲存晶片",
+      "fallbacks": ["000660.KS", "HXSCL"]
+    },
+    {
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "sector": "記憶體半導體"
+    },
+    {
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "sector": "電動車與自動駕駛"
+    },
+    {
+      "symbol": "SPCX",
+      "name": "SPAC ETF (SPCX)",
+      "sector": "美股主題 ETF"
+    }
+  ]
+}
