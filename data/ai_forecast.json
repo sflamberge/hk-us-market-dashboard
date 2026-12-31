@@ -1,41 +1,41 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2026-12-31 13:02 HKT",
-  "updated_at_iso": "2026-12-31T13:02:27.585815+08:00",
+  "updated_at_hkt": "2026-12-31 17:12 HKT",
+  "updated_at_iso": "2026-12-31T17:12:51.257022+08:00",
   "engine_mode": "quant_fallback",
   "engine_label": "客觀量化規則引擎（未配置 LLM_API_KEY）",
   "disclaimer": "本系統僅基於客觀歷史價量與技術指標進行情境推演，不構成任何投資建議或買賣依據。",
   "macro_weather": {
     "status": "bearish",
     "label": "避險情緒升溫",
-    "summary": "標普期貨 -0.85%；納指期貨 -0.72%；VIX 報 16.82；10Y 美債息 5.06%；離岸人民幣 6.6632 (-0.63%)",
+    "summary": "標普期貨 -0.39%；納指期貨 -0.40%；VIX 報 17.80；10Y 美債息 5.06%；離岸人民幣 6.6670 (-0.57%)",
     "indicators": [
       {
         "symbol": "ES=F",
         "name": "標普期貨",
-        "price": 7391.5,
-        "change_pct_1d": -0.85,
+        "price": 7362.75,
+        "change_pct_1d": -0.39,
         "decimals": 2,
         "unit": "pts",
-        "last_date": "2026-12-30"
+        "last_date": "2026-12-31"
       },
       {
         "symbol": "NQ=F",
         "name": "納指期貨",
-        "price": 27819.25,
-        "change_pct_1d": -0.72,
+        "price": 27709.25,
+        "change_pct_1d": -0.4,
         "decimals": 2,
         "unit": "pts",
-        "last_date": "2026-12-30"
+        "last_date": "2026-12-31"
       },
       {
         "symbol": "^VIX",
         "name": "VIX 恐慌指數",
-        "price": 16.82,
-        "change_pct_1d": 8.17,
+        "price": 17.8,
+        "change_pct_1d": 5.83,
         "decimals": 2,
         "unit": "",
-        "last_date": "2026-12-30"
+        "last_date": "2026-12-31"
       },
       {
         "symbol": "^TNX",
@@ -49,8 +49,8 @@
       {
         "symbol": "CNH=X",
         "name": "離岸人民幣 (USD/CNH)",
-        "price": 6.6632,
-        "change_pct_1d": -0.63,
+        "price": 6.667,
+        "change_pct_1d": -0.57,
         "decimals": 4,
         "unit": "",
         "last_date": "2026-12-31"

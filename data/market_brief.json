@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2026-12-31 13:02 HKT",
-  "updated_at_iso": "2026-12-31T13:02:28.024066+08:00",
+  "updated_at_hkt": "2026-12-31 17:12 HKT",
+  "updated_at_iso": "2026-12-31T17:12:51.616028+08:00",
   "total_assets": 8,
   "valid_counts": {
     "1d": 8,
@@ -19,14 +19,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 51277.0,
+        "close": 50990.0,
         "decimals": 0,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.75,
-          "5d": 2.85,
-          "20d": 9.39
+          "1d": 2.11,
+          "5d": 3.43,
+          "20d": 8.65
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -37,14 +37,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 76.36,
+        "close": 79.85,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -3.26,
-          "5d": -9.46,
-          "20d": -11.63
+          "1d": 4.57,
+          "5d": -1.77,
+          "20d": -8.21
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -59,14 +59,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 51277.0,
+        "close": 50990.0,
         "decimals": 0,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.75,
-          "5d": 2.85,
-          "20d": 9.39
+          "1d": 2.11,
+          "5d": 3.43,
+          "20d": 8.65
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -77,14 +77,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 76.36,
+        "close": 79.85,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -3.26,
-          "5d": -9.46,
-          "20d": -11.63
+          "1d": 4.57,
+          "5d": -1.77,
+          "20d": -8.21
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -145,11 +145,29 @@
           }
         }
       },
-      "snapshot_note": "現貨 · 延遲快照 2026-12-31 13:02 HKT"
+      "snapshot_note": "現貨 · 延遲快照 2026-12-31 17:12 HKT"
     }
   },
   "rankings": {
     "1d": [
+      {
+        "id": "WTI",
+        "name": "WTI 原油期貨",
+        "en_name": "WTI Crude Oil",
+        "category": "商品",
+        "symbol": "CL=F",
+        "fallback_used": false,
+        "close": 79.85,
+        "decimals": 2,
+        "last_date": "2026-12-31",
+        "bars_loaded": 60,
+        "returns": {
+          "1d": 4.57,
+          "5d": -1.77,
+          "20d": -8.21
+        },
+        "wave_tag": "回調段 · 20 交易日"
+      },
       {
         "id": "BTC",
         "name": "比特幣",
@@ -157,16 +175,34 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 51277.0,
+        "close": 50990.0,
         "decimals": 0,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.75,
-          "5d": 2.85,
-          "20d": 9.39
+          "1d": 2.11,
+          "5d": 3.43,
+          "20d": 8.65
         },
         "wave_tag": "回升段 · 20 交易日"
+      },
+      {
+        "id": "GOLD",
+        "name": "黃金期貨",
+        "en_name": "Gold Futures",
+        "category": "商品",
+        "symbol": "GC=F",
+        "fallback_used": false,
+        "close": 3572.0,
+        "decimals": 2,
+        "last_date": "2026-12-31",
+        "bars_loaded": 60,
+        "returns": {
+          "1d": 1.09,
+          "5d": -1.29,
+          "20d": -2.92
+        },
+        "wave_tag": "回調段 · 20 交易日"
       },
       {
         "id": "HSI",
@@ -241,24 +277,6 @@
         "wave_tag": "回調段 · 20 交易日"
       },
       {
-        "id": "GOLD",
-        "name": "黃金期貨",
-        "en_name": "Gold Futures",
-        "category": "商品",
-        "symbol": "GC=F",
-        "fallback_used": false,
-        "close": 3533.6,
-        "decimals": 2,
-        "last_date": "2026-12-30",
-        "bars_loaded": 60,
-        "returns": {
-          "1d": -0.86,
-          "5d": -2.04,
-          "20d": -2.59
-        },
-        "wave_tag": "回調段 · 20 交易日"
-      },
-      {
         "id": "DJI",
         "name": "道瓊斯指數",
         "en_name": "Dow Jones",
@@ -273,24 +291,6 @@
           "1d": -0.98,
           "5d": 0.36,
           "20d": -1.91
-        },
-        "wave_tag": "回調段 · 20 交易日"
-      },
-      {
-        "id": "WTI",
-        "name": "WTI 原油期貨",
-        "en_name": "WTI Crude Oil",
-        "category": "商品",
-        "symbol": "CL=F",
-        "fallback_used": false,
-        "close": 76.36,
-        "decimals": 2,
-        "last_date": "2026-12-30",
-        "bars_loaded": 60,
-        "returns": {
-          "1d": -3.26,
-          "5d": -9.46,
-          "20d": -11.63
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -303,14 +303,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 51277.0,
+        "close": 50990.0,
         "decimals": 0,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.75,
-          "5d": 2.85,
-          "20d": 9.39
+          "1d": 2.11,
+          "5d": 3.43,
+          "20d": 8.65
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -411,14 +411,14 @@
         "category": "商品",
         "symbol": "GC=F",
         "fallback_used": false,
-        "close": 3533.6,
+        "close": 3572.0,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -0.86,
-          "5d": -2.04,
-          "20d": -2.59
+          "1d": 1.09,
+          "5d": -1.29,
+          "20d": -2.92
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -429,14 +429,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 76.36,
+        "close": 79.85,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -3.26,
-          "5d": -9.46,
-          "20d": -11.63
+          "1d": 4.57,
+          "5d": -1.77,
+          "20d": -8.21
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -449,14 +449,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 51277.0,
+        "close": 50990.0,
         "decimals": 0,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.75,
-          "5d": 2.85,
-          "20d": 9.39
+          "1d": 2.11,
+          "5d": 3.43,
+          "20d": 8.65
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -557,14 +557,14 @@
         "category": "商品",
         "symbol": "GC=F",
         "fallback_used": false,
-        "close": 3533.6,
+        "close": 3572.0,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -0.86,
-          "5d": -2.04,
-          "20d": -2.59
+          "1d": 1.09,
+          "5d": -1.29,
+          "20d": -2.92
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -575,14 +575,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 76.36,
+        "close": 79.85,
         "decimals": 2,
-        "last_date": "2026-12-30",
+        "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -3.26,
-          "5d": -9.46,
-          "20d": -11.63
+          "1d": 4.57,
+          "5d": -1.77,
+          "20d": -8.21
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -686,14 +686,14 @@
       "category": "商品",
       "symbol": "GC=F",
       "fallback_used": false,
-      "close": 3533.6,
+      "close": 3572.0,
       "decimals": 2,
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": -0.86,
-        "5d": -2.04,
-        "20d": -2.59
+        "1d": 1.09,
+        "5d": -1.29,
+        "20d": -2.92
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -704,14 +704,14 @@
       "category": "商品",
       "symbol": "CL=F",
       "fallback_used": false,
-      "close": 76.36,
+      "close": 79.85,
       "decimals": 2,
-      "last_date": "2026-12-30",
+      "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": -3.26,
-        "5d": -9.46,
-        "20d": -11.63
+        "1d": 4.57,
+        "5d": -1.77,
+        "20d": -8.21
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -722,14 +722,14 @@
       "category": "加密",
       "symbol": "BTC-USD",
       "fallback_used": false,
-      "close": 51277.0,
+      "close": 50990.0,
       "decimals": 0,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": 6.75,
-        "5d": 2.85,
-        "20d": 9.39
+        "1d": 2.11,
+        "5d": 3.43,
+        "20d": 8.65
       },
       "wave_tag": "回升段 · 20 交易日"
     }
