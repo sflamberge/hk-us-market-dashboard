@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2027-01-01 00:44 HKT",
-  "updated_at_iso": "2027-01-01T00:44:38.693087+08:00",
+  "updated_at_hkt": "2027-01-01 09:40 HKT",
+  "updated_at_iso": "2027-01-01T09:40:42.160221+08:00",
   "total_assets": 8,
   "valid_counts": {
     "1d": 8,
@@ -37,14 +37,14 @@
         "category": "美股",
         "symbol": "^IXIC",
         "fallback_used": false,
-        "close": 24371.93,
+        "close": 24493.17,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.45,
-          "5d": -2.63,
-          "20d": -1.28
+          "1d": -0.96,
+          "5d": -2.14,
+          "20d": -0.79
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -59,14 +59,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49143.0,
+        "close": 49125.0,
         "decimals": 0,
-        "last_date": "2026-12-31",
+        "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.59,
-          "5d": -0.31,
-          "20d": 4.71
+          "1d": -1.63,
+          "5d": -0.35,
+          "20d": 4.68
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -77,14 +77,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 81.16,
+        "close": 80.64,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.29,
-          "5d": -0.16,
-          "20d": -6.7
+          "1d": 5.61,
+          "5d": -0.8,
+          "20d": -7.3
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -145,7 +145,7 @@
           }
         }
       },
-      "snapshot_note": "現貨 · 延遲快照 2027-01-01 00:44 HKT"
+      "snapshot_note": "現貨 · 延遲快照 2027-01-01 09:40 HKT"
     }
   },
   "rankings": {
@@ -157,14 +157,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 81.16,
+        "close": 80.64,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.29,
-          "5d": -0.16,
-          "20d": -6.7
+          "1d": 5.61,
+          "5d": -0.8,
+          "20d": -7.3
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -175,14 +175,14 @@
         "category": "商品",
         "symbol": "GC=F",
         "fallback_used": false,
-        "close": 3581.8,
+        "close": 3588.9,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 1.36,
-          "5d": -1.02,
-          "20d": -2.66
+          "1d": 1.56,
+          "5d": -0.82,
+          "20d": -2.46
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -229,14 +229,14 @@
         "category": "美股",
         "symbol": "^DJI",
         "fallback_used": false,
-        "close": 49412.62,
+        "close": 49520.78,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.1,
-          "5d": -1.38,
-          "20d": -3.6
+          "1d": -0.88,
+          "5d": -1.17,
+          "20d": -3.39
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -247,14 +247,14 @@
         "category": "美股",
         "symbol": "^GSPC",
         "fallback_used": false,
-        "close": 7244.03,
+        "close": 7265.61,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.19,
-          "5d": -1.82,
-          "20d": -2.12
+          "1d": -0.9,
+          "5d": -1.53,
+          "20d": -1.83
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -265,14 +265,14 @@
         "category": "美股",
         "symbol": "^IXIC",
         "fallback_used": false,
-        "close": 24371.93,
+        "close": 24493.17,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.45,
-          "5d": -2.63,
-          "20d": -1.28
+          "1d": -0.96,
+          "5d": -2.14,
+          "20d": -0.79
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -283,14 +283,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49143.0,
+        "close": 49125.0,
         "decimals": 0,
-        "last_date": "2026-12-31",
+        "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.59,
-          "5d": -0.31,
-          "20d": 4.71
+          "1d": -1.63,
+          "5d": -0.35,
+          "20d": 4.68
         },
         "wave_tag": "回升段 · 20 交易日"
       }
@@ -315,38 +315,20 @@
         "wave_tag": "回調段 · 20 交易日"
       },
       {
-        "id": "WTI",
-        "name": "WTI 原油期貨",
-        "en_name": "WTI Crude Oil",
-        "category": "商品",
-        "symbol": "CL=F",
-        "fallback_used": false,
-        "close": 81.16,
-        "decimals": 2,
-        "last_date": "2026-12-31",
-        "bars_loaded": 60,
-        "returns": {
-          "1d": 6.29,
-          "5d": -0.16,
-          "20d": -6.7
-        },
-        "wave_tag": "回調段 · 20 交易日"
-      },
-      {
         "id": "BTC",
         "name": "比特幣",
         "en_name": "Bitcoin",
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49143.0,
+        "close": 49125.0,
         "decimals": 0,
-        "last_date": "2026-12-31",
+        "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.59,
-          "5d": -0.31,
-          "20d": 4.71
+          "1d": -1.63,
+          "5d": -0.35,
+          "20d": 4.68
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -369,20 +351,38 @@
         "wave_tag": "回調段 · 20 交易日"
       },
       {
+        "id": "WTI",
+        "name": "WTI 原油期貨",
+        "en_name": "WTI Crude Oil",
+        "category": "商品",
+        "symbol": "CL=F",
+        "fallback_used": false,
+        "close": 80.64,
+        "decimals": 2,
+        "last_date": "2026-12-31",
+        "bars_loaded": 60,
+        "returns": {
+          "1d": 5.61,
+          "5d": -0.8,
+          "20d": -7.3
+        },
+        "wave_tag": "回調段 · 20 交易日"
+      },
+      {
         "id": "GOLD",
         "name": "黃金期貨",
         "en_name": "Gold Futures",
         "category": "商品",
         "symbol": "GC=F",
         "fallback_used": false,
-        "close": 3581.8,
+        "close": 3588.9,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 1.36,
-          "5d": -1.02,
-          "20d": -2.66
+          "1d": 1.56,
+          "5d": -0.82,
+          "20d": -2.46
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -393,14 +393,14 @@
         "category": "美股",
         "symbol": "^DJI",
         "fallback_used": false,
-        "close": 49412.62,
+        "close": 49520.78,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.1,
-          "5d": -1.38,
-          "20d": -3.6
+          "1d": -0.88,
+          "5d": -1.17,
+          "20d": -3.39
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -411,14 +411,14 @@
         "category": "美股",
         "symbol": "^GSPC",
         "fallback_used": false,
-        "close": 7244.03,
+        "close": 7265.61,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.19,
-          "5d": -1.82,
-          "20d": -2.12
+          "1d": -0.9,
+          "5d": -1.53,
+          "20d": -1.83
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -429,14 +429,14 @@
         "category": "美股",
         "symbol": "^IXIC",
         "fallback_used": false,
-        "close": 24371.93,
+        "close": 24493.17,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.45,
-          "5d": -2.63,
-          "20d": -1.28
+          "1d": -0.96,
+          "5d": -2.14,
+          "20d": -0.79
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -449,14 +449,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49143.0,
+        "close": 49125.0,
         "decimals": 0,
-        "last_date": "2026-12-31",
+        "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.59,
-          "5d": -0.31,
-          "20d": 4.71
+          "1d": -1.63,
+          "5d": -0.35,
+          "20d": 4.68
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -485,14 +485,14 @@
         "category": "美股",
         "symbol": "^IXIC",
         "fallback_used": false,
-        "close": 24371.93,
+        "close": 24493.17,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.45,
-          "5d": -2.63,
-          "20d": -1.28
+          "1d": -0.96,
+          "5d": -2.14,
+          "20d": -0.79
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -521,14 +521,14 @@
         "category": "美股",
         "symbol": "^GSPC",
         "fallback_used": false,
-        "close": 7244.03,
+        "close": 7265.61,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.19,
-          "5d": -1.82,
-          "20d": -2.12
+          "1d": -0.9,
+          "5d": -1.53,
+          "20d": -1.83
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -539,14 +539,14 @@
         "category": "商品",
         "symbol": "GC=F",
         "fallback_used": false,
-        "close": 3581.8,
+        "close": 3588.9,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 1.36,
-          "5d": -1.02,
-          "20d": -2.66
+          "1d": 1.56,
+          "5d": -0.82,
+          "20d": -2.46
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -557,14 +557,14 @@
         "category": "美股",
         "symbol": "^DJI",
         "fallback_used": false,
-        "close": 49412.62,
+        "close": 49520.78,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.1,
-          "5d": -1.38,
-          "20d": -3.6
+          "1d": -0.88,
+          "5d": -1.17,
+          "20d": -3.39
         },
         "wave_tag": "回調段 · 20 交易日"
       },
@@ -575,14 +575,14 @@
         "category": "商品",
         "symbol": "CL=F",
         "fallback_used": false,
-        "close": 81.16,
+        "close": 80.64,
         "decimals": 2,
         "last_date": "2026-12-31",
         "bars_loaded": 60,
         "returns": {
-          "1d": 6.29,
-          "5d": -0.16,
-          "20d": -6.7
+          "1d": 5.61,
+          "5d": -0.8,
+          "20d": -7.3
         },
         "wave_tag": "回調段 · 20 交易日"
       }
@@ -632,14 +632,14 @@
       "category": "美股",
       "symbol": "^GSPC",
       "fallback_used": false,
-      "close": 7244.03,
+      "close": 7265.61,
       "decimals": 2,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": -1.19,
-        "5d": -1.82,
-        "20d": -2.12
+        "1d": -0.9,
+        "5d": -1.53,
+        "20d": -1.83
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -650,14 +650,14 @@
       "category": "美股",
       "symbol": "^IXIC",
       "fallback_used": false,
-      "close": 24371.93,
+      "close": 24493.17,
       "decimals": 2,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": -1.45,
-        "5d": -2.63,
-        "20d": -1.28
+        "1d": -0.96,
+        "5d": -2.14,
+        "20d": -0.79
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -668,14 +668,14 @@
       "category": "美股",
       "symbol": "^DJI",
       "fallback_used": false,
-      "close": 49412.62,
+      "close": 49520.78,
       "decimals": 2,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": -1.1,
-        "5d": -1.38,
-        "20d": -3.6
+        "1d": -0.88,
+        "5d": -1.17,
+        "20d": -3.39
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -686,14 +686,14 @@
       "category": "商品",
       "symbol": "GC=F",
       "fallback_used": false,
-      "close": 3581.8,
+      "close": 3588.9,
       "decimals": 2,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": 1.36,
-        "5d": -1.02,
-        "20d": -2.66
+        "1d": 1.56,
+        "5d": -0.82,
+        "20d": -2.46
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -704,14 +704,14 @@
       "category": "商品",
       "symbol": "CL=F",
       "fallback_used": false,
-      "close": 81.16,
+      "close": 80.64,
       "decimals": 2,
       "last_date": "2026-12-31",
       "bars_loaded": 60,
       "returns": {
-        "1d": 6.29,
-        "5d": -0.16,
-        "20d": -6.7
+        "1d": 5.61,
+        "5d": -0.8,
+        "20d": -7.3
       },
       "wave_tag": "回調段 · 20 交易日"
     },
@@ -722,14 +722,14 @@
       "category": "加密",
       "symbol": "BTC-USD",
       "fallback_used": false,
-      "close": 49143.0,
+      "close": 49125.0,
       "decimals": 0,
-      "last_date": "2026-12-31",
+      "last_date": "2027-01-01",
       "bars_loaded": 60,
       "returns": {
-        "1d": -1.59,
-        "5d": -0.31,
-        "20d": 4.71
+        "1d": -1.63,
+        "5d": -0.35,
+        "20d": 4.68
       },
       "wave_tag": "回升段 · 20 交易日"
     }
