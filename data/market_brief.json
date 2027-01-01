@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2027-01-01 13:06 HKT",
-  "updated_at_iso": "2027-01-01T13:06:46.908180+08:00",
+  "updated_at_hkt": "2027-01-01 17:14 HKT",
+  "updated_at_iso": "2027-01-01T17:14:10.210628+08:00",
   "total_assets": 8,
   "valid_counts": {
     "1d": 8,
@@ -59,14 +59,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49094.0,
+        "close": 49435.0,
         "decimals": 0,
         "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.69,
-          "5d": -0.41,
-          "20d": 4.61
+          "1d": 0.23,
+          "5d": 0.4,
+          "20d": 3.85
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -145,7 +145,7 @@
           }
         }
       },
-      "snapshot_note": "現貨 · 延遲快照 2027-01-01 13:06 HKT"
+      "snapshot_note": "現貨 · 延遲快照 2027-01-01 17:14 HKT"
     }
   },
   "rankings": {
@@ -203,6 +203,24 @@
           "20d": -1.54
         },
         "wave_tag": "回調段 · 20 交易日"
+      },
+      {
+        "id": "BTC",
+        "name": "比特幣",
+        "en_name": "Bitcoin",
+        "category": "加密",
+        "symbol": "BTC-USD",
+        "fallback_used": false,
+        "close": 49435.0,
+        "decimals": 0,
+        "last_date": "2027-01-01",
+        "bars_loaded": 60,
+        "returns": {
+          "1d": 0.23,
+          "5d": 0.4,
+          "20d": 3.85
+        },
+        "wave_tag": "回升段 · 20 交易日"
       },
       {
         "id": "HSI",
@@ -275,24 +293,6 @@
           "20d": -0.79
         },
         "wave_tag": "回調段 · 20 交易日"
-      },
-      {
-        "id": "BTC",
-        "name": "比特幣",
-        "en_name": "Bitcoin",
-        "category": "加密",
-        "symbol": "BTC-USD",
-        "fallback_used": false,
-        "close": 49094.0,
-        "decimals": 0,
-        "last_date": "2027-01-01",
-        "bars_loaded": 60,
-        "returns": {
-          "1d": -1.69,
-          "5d": -0.41,
-          "20d": 4.61
-        },
-        "wave_tag": "回升段 · 20 交易日"
       }
     ],
     "5d": [
@@ -321,14 +321,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49094.0,
+        "close": 49435.0,
         "decimals": 0,
         "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.69,
-          "5d": -0.41,
-          "20d": 4.61
+          "1d": 0.23,
+          "5d": 0.4,
+          "20d": 3.85
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -449,14 +449,14 @@
         "category": "加密",
         "symbol": "BTC-USD",
         "fallback_used": false,
-        "close": 49094.0,
+        "close": 49435.0,
         "decimals": 0,
         "last_date": "2027-01-01",
         "bars_loaded": 60,
         "returns": {
-          "1d": -1.69,
-          "5d": -0.41,
-          "20d": 4.61
+          "1d": 0.23,
+          "5d": 0.4,
+          "20d": 3.85
         },
         "wave_tag": "回升段 · 20 交易日"
       },
@@ -722,14 +722,14 @@
       "category": "加密",
       "symbol": "BTC-USD",
       "fallback_used": false,
-      "close": 49094.0,
+      "close": 49435.0,
       "decimals": 0,
       "last_date": "2027-01-01",
       "bars_loaded": 60,
       "returns": {
-        "1d": -1.69,
-        "5d": -0.41,
-        "20d": 4.61
+        "1d": 0.23,
+        "5d": 0.4,
+        "20d": 3.85
       },
       "wave_tag": "回升段 · 20 交易日"
     }
