@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2027-01-01 21:50 HKT",
-  "updated_at_iso": "2027-01-01T21:50:55.436735+08:00",
+  "updated_at_hkt": "2027-01-02 00:41 HKT",
+  "updated_at_iso": "2027-01-02T00:41:23.191726+08:00",
   "market_scope": "all",
   "macro": [
     {
@@ -297,20 +297,20 @@
       "unit": "",
       "decimals": 4,
       "last_date": "2027-01-01",
-      "current_price": 6.665,
+      "current_price": 6.6543,
       "prev_close": 6.7052,
-      "change_pct_1d": -0.6,
-      "change_pct_5d": -0.6,
-      "change_pct_20d": 0.07,
-      "ma10": 6.7012,
-      "ma20": 6.6901,
-      "ma50": 6.6769,
+      "change_pct_1d": -0.76,
+      "change_pct_5d": -0.76,
+      "change_pct_20d": -0.09,
+      "ma10": 6.7001,
+      "ma20": 6.6896,
+      "ma50": 6.6766,
       "ma_structure": "承壓月季線下方（偏弱結構）",
-      "rsi14": 33.5,
+      "rsi14": 29.38,
       "macd": {
-        "dif": 0.006,
-        "dea": 0.008,
-        "histogram": -0.004,
+        "dif": 0.005,
+        "dea": 0.007,
+        "histogram": -0.005,
         "prev_histogram": 0.002,
         "state": "剛現空頭死叉"
       },
@@ -318,7 +318,7 @@
       "atr14": 0.0064,
       "high_20d": 6.711,
       "low_20d": 6.6543,
-      "range_pos_20d_pct": 18.9,
+      "range_pos_20d_pct": 0.0,
       "unfilled_gaps": [
         {
           "type": "down_gap",
@@ -349,8 +349,8 @@
           "reason": "心理整數關口 (6.5)"
         },
         "r1": {
-          "price": 6.7012,
-          "reason": "MA10 均線 (6.7012)"
+          "price": 6.6896,
+          "reason": "MA20 月線 (6.6896)"
         },
         "r2": {
           "price": 7.0,
