@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2027-01-01 17:13 HKT",
-  "updated_at_iso": "2027-01-01T17:13:58.032089+08:00",
+  "updated_at_hkt": "2027-01-01 21:50 HKT",
+  "updated_at_iso": "2027-01-01T21:50:55.436735+08:00",
   "market_scope": "all",
   "macro": [
     {
@@ -440,29 +440,29 @@
       "sector": "",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 3.46,
-      "prev_close": 3.44,
-      "change_pct_1d": 0.52,
-      "change_pct_5d": -0.8,
-      "change_pct_20d": -1.54,
-      "ma10": 3.49,
+      "last_date": "2026-12-31",
+      "current_price": 3.45,
+      "prev_close": 3.46,
+      "change_pct_1d": -0.35,
+      "change_pct_5d": -2.1,
+      "change_pct_20d": -0.52,
+      "ma10": 3.48,
       "ma20": 3.48,
-      "ma50": 3.62,
+      "ma50": 3.61,
       "ma_structure": "承壓月季線下方（偏弱結構）",
-      "rsi14": 44.31,
+      "rsi14": 43.54,
       "macd": {
-        "dif": -0.04,
-        "dea": -0.049,
-        "histogram": 0.018,
-        "prev_histogram": 0.021,
+        "dif": -0.039,
+        "dea": -0.047,
+        "histogram": 0.015,
+        "prev_histogram": 0.018,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 1.1,
-      "atr14": 0.08,
+      "volume_ratio": null,
+      "atr14": 0.07,
       "high_20d": 3.59,
       "low_20d": 3.36,
-      "range_pos_20d_pct": 42.5,
+      "range_pos_20d_pct": 37.2,
       "unfilled_gaps": [
         {
           "type": "down_gap",
@@ -493,8 +493,8 @@
           "reason": "近 10 日低位 (3.41)"
         },
         "r1": {
-          "price": 3.49,
-          "reason": "MA10 均線 (3.49)"
+          "price": 3.48,
+          "reason": "MA20 月線 (3.48)"
         },
         "r2": {
           "price": 3.54,
