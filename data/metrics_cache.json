@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "updated_at_hkt": "2027-01-01 09:40 HKT",
-  "updated_at_iso": "2027-01-01T09:40:29.572103+08:00",
+  "updated_at_hkt": "2027-01-01 13:06 HKT",
+  "updated_at_iso": "2027-01-01T13:06:37.263246+08:00",
   "market_scope": "all",
   "macro": [
     {
@@ -14,42 +14,42 @@
       "unit": "pts",
       "decimals": 2,
       "last_date": "2026-12-31",
-      "current_price": 7306.0,
+      "current_price": 7315.5,
       "prev_close": 7391.5,
-      "change_pct_1d": -1.16,
-      "change_pct_5d": -1.82,
-      "change_pct_20d": -1.47,
-      "ma10": 7377.81,
-      "ma20": 7262.02,
-      "ma50": 7401.82,
+      "change_pct_1d": -1.03,
+      "change_pct_5d": -1.69,
+      "change_pct_20d": -1.34,
+      "ma10": 7378.76,
+      "ma20": 7262.49,
+      "ma50": 7402.01,
       "ma_structure": "均線交織震盪",
-      "rsi14": 48.64,
+      "rsi14": 49.09,
       "macd": {
-        "dif": 13.559,
-        "dea": -19.012,
-        "histogram": 65.142,
+        "dif": 14.317,
+        "dea": -18.861,
+        "histogram": 66.355,
         "prev_histogram": 90.985,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": null,
-      "atr14": 641.39,
+      "volume_ratio": 0.86,
+      "atr14": 122.11,
       "high_20d": 7499.75,
-      "low_20d": 0.0,
-      "range_pos_20d_pct": 97.4,
+      "low_20d": 6862.25,
+      "range_pos_20d_pct": 71.1,
       "unfilled_gaps": [
         {
-          "type": "down_gap",
-          "label": "未補向下裂口（阻力帶）",
-          "date": "2026-12-31",
-          "lower": 0.0,
-          "upper": 7359.0
+          "type": "up_gap",
+          "label": "未補向上裂口（支撐帶）",
+          "date": "2026-12-21",
+          "lower": 7215.06,
+          "upper": 7272.0
         }
       ],
       "psychological_levels": {
         "step": 100.0,
         "below": [
-          7200.0,
-          7100.0
+          7300.0,
+          7200.0
         ],
         "above": [
           7400.0,
@@ -58,20 +58,20 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 6266.19,
-          "reason": "2.4x ATR14 深層緩衝支撐"
+          "price": 7200.0,
+          "reason": "心理整數關口 (7200.0)"
         },
         "s1": {
-          "price": 7100.0,
-          "reason": "心理整數關口 (7100.0)"
+          "price": 7272.0,
+          "reason": "2026-12-21 未補裂口上沿"
         },
         "r1": {
-          "price": 7499.75,
-          "reason": "近 10 日高位 (7499.75)"
+          "price": 7378.76,
+          "reason": "MA10 均線 (7378.76)"
         },
         "r2": {
-          "price": 8333.56,
-          "reason": "2.4x ATR14 延伸阻力測算"
+          "price": 7499.75,
+          "reason": "近 10 日高位 (7499.75)"
         }
       }
     },
@@ -85,37 +85,29 @@
       "unit": "pts",
       "decimals": 2,
       "last_date": "2026-12-31",
-      "current_price": 27471.0,
+      "current_price": 27493.25,
       "prev_close": 27819.25,
-      "change_pct_1d": -1.25,
-      "change_pct_5d": -2.39,
-      "change_pct_20d": 0.2,
-      "ma10": 27865.92,
-      "ma20": 27183.18,
-      "ma50": 27602.71,
+      "change_pct_1d": -1.17,
+      "change_pct_5d": -2.31,
+      "change_pct_20d": 0.29,
+      "ma10": 27868.14,
+      "ma20": 27184.3,
+      "ma50": 27603.16,
       "ma_structure": "均線交織震盪",
-      "rsi14": 49.96,
+      "rsi14": 50.17,
       "macd": {
-        "dif": 148.63,
-        "dea": 11.721,
-        "histogram": 273.817,
+        "dif": 150.405,
+        "dea": 12.076,
+        "histogram": 276.656,
         "prev_histogram": 393.688,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": null,
-      "atr14": 2594.15,
+      "volume_ratio": 0.82,
+      "atr14": 651.13,
       "high_20d": 28389.5,
-      "low_20d": 0.0,
-      "range_pos_20d_pct": 96.8,
-      "unfilled_gaps": [
-        {
-          "type": "down_gap",
-          "label": "未補向下裂口（阻力帶）",
-          "date": "2026-12-31",
-          "lower": 0.0,
-          "upper": 27631.0
-        }
-      ],
+      "low_20d": 25550.0,
+      "range_pos_20d_pct": 68.4,
+      "unfilled_gaps": [],
       "psychological_levels": {
         "step": 500.0,
         "below": [
@@ -129,20 +121,20 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 23127.61,
-          "reason": "2.4x ATR14 深層緩衝支撐"
-        },
-        "s1": {
           "price": 26500.0,
           "reason": "心理整數關口 (26500.0)"
         },
+        "s1": {
+          "price": 27184.3,
+          "reason": "MA20 月線 (27184.3)"
+        },
         "r1": {
-          "price": 28389.5,
-          "reason": "近 10 日高位 (28389.5)"
+          "price": 27868.14,
+          "reason": "MA10 均線 (27868.14)"
         },
         "r2": {
-          "price": 31761.89,
-          "reason": "2.4x ATR14 延伸阻力測算"
+          "price": 28389.5,
+          "reason": "近 10 日高位 (28389.5)"
         }
       }
     },
@@ -304,36 +296,36 @@
       "sector": "",
       "unit": "",
       "decimals": 4,
-      "last_date": "2026-12-31",
-      "current_price": 6.7052,
+      "last_date": "2027-01-01",
+      "current_price": 6.665,
       "prev_close": 6.7052,
-      "change_pct_1d": 0.0,
-      "change_pct_5d": 0.0,
-      "change_pct_20d": 0.63,
-      "ma10": 6.7058,
-      "ma20": 6.6899,
-      "ma50": 6.6771,
-      "ma_structure": "站穩月季線上方（偏多結構）",
-      "rsi14": 70.36,
+      "change_pct_1d": -0.6,
+      "change_pct_5d": -0.6,
+      "change_pct_20d": 0.07,
+      "ma10": 6.7012,
+      "ma20": 6.6901,
+      "ma50": 6.6769,
+      "ma_structure": "承壓月季線下方（偏弱結構）",
+      "rsi14": 33.5,
       "macd": {
-        "dif": 0.009,
+        "dif": 0.006,
         "dea": 0.008,
-        "histogram": 0.002,
-        "prev_histogram": 0.003,
-        "state": "紅柱收斂（多頭動能放緩）"
+        "histogram": -0.004,
+        "prev_histogram": 0.002,
+        "state": "剛現空頭死叉"
       },
       "volume_ratio": null,
-      "atr14": 0.0031,
+      "atr14": 0.0064,
       "high_20d": 6.711,
-      "low_20d": 6.66,
-      "range_pos_20d_pct": 88.6,
+      "low_20d": 6.6543,
+      "range_pos_20d_pct": 18.9,
       "unfilled_gaps": [
         {
-          "type": "up_gap",
-          "label": "未補向上裂口（支撐帶）",
-          "date": "2026-12-16",
-          "lower": 6.6781,
-          "upper": 6.7004
+          "type": "down_gap",
+          "label": "未補向下裂口（阻力帶）",
+          "date": "2027-01-01",
+          "lower": 6.6654,
+          "upper": 6.7052
         }
       ],
       "psychological_levels": {
@@ -349,20 +341,20 @@
       },
       "candidate_levels": {
         "s2": {
+          "price": 6.0,
+          "reason": "心理整數關口 (6.0)"
+        },
+        "s1": {
           "price": 6.5,
           "reason": "心理整數關口 (6.5)"
         },
-        "s1": {
-          "price": 6.6781,
-          "reason": "2026-12-16 未補裂口下沿"
-        },
         "r1": {
-          "price": 7.0,
-          "reason": "心理整數關口 (7.0)"
+          "price": 6.7012,
+          "reason": "MA10 均線 (6.7012)"
         },
         "r2": {
-          "price": 7.5,
-          "reason": "心理整數關口 (7.5)"
+          "price": 7.0,
+          "reason": "心理整數關口 (7.0)"
         }
       }
     }
@@ -377,29 +369,29 @@
       "sector": "",
       "unit": "",
       "decimals": 0,
-      "last_date": "2026-12-30",
-      "current_price": 22724.0,
-      "prev_close": 22496.0,
-      "change_pct_1d": 1.01,
-      "change_pct_5d": 2.22,
-      "change_pct_20d": -0.34,
-      "ma10": 22318.0,
-      "ma20": 22355.0,
-      "ma50": 22930.0,
+      "last_date": "2026-12-31",
+      "current_price": 22773.0,
+      "prev_close": 22724.0,
+      "change_pct_1d": 0.22,
+      "change_pct_5d": 0.8,
+      "change_pct_20d": 0.49,
+      "ma10": 22399.0,
+      "ma20": 22361.0,
+      "ma50": 22912.0,
       "ma_structure": "均線交織震盪",
-      "rsi14": 53.2,
+      "rsi14": 54.19,
       "macd": {
-        "dif": -118.628,
-        "dea": -221.79,
-        "histogram": 206.324,
-        "prev_histogram": 179.586,
+        "dif": -82.43,
+        "dea": -193.661,
+        "histogram": 222.46,
+        "prev_histogram": 206.119,
         "state": "紅柱放大（多頭動能增強）"
       },
-      "volume_ratio": 1.01,
-      "atr14": 317.0,
+      "volume_ratio": 0.79,
+      "atr14": 314.0,
       "high_20d": 22858.0,
       "low_20d": 21714.0,
-      "range_pos_20d_pct": 88.3,
+      "range_pos_20d_pct": 92.6,
       "unfilled_gaps": [
         {
           "type": "down_gap",
@@ -422,20 +414,20 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 22318.0,
-          "reason": "MA10 均線 (22318.0)"
+          "price": 22000.0,
+          "reason": "心理整數關口 (22000.0)"
         },
         "s1": {
           "price": 22500.0,
           "reason": "心理整數關口 (22500.0)"
         },
         "r1": {
-          "price": 22858.0,
-          "reason": "近 10 日高位 (22858.0)"
+          "price": 22912.0,
+          "reason": "MA50 季線 (22912.0)"
         },
         "r2": {
-          "price": 23050.0,
-          "reason": "2026-11-19 向下裂口下沿"
+          "price": 23208.0,
+          "reason": "2026-11-19 向下裂口上沿"
         }
       }
     },
@@ -537,7 +529,7 @@
         "prev_histogram": 76.039,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 0.41,
+      "volume_ratio": 0.83,
       "atr14": 101.51,
       "high_20d": 7436.59,
       "low_20d": 6885.91,
@@ -608,7 +600,7 @@
         "prev_histogram": 326.068,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 0.12,
+      "volume_ratio": 0.77,
       "atr14": 537.58,
       "high_20d": 28118.45,
       "low_20d": 25725.86,
@@ -1009,29 +1001,29 @@
       "sector": "AI 算力晶片",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 136.67,
-      "prev_close": 140.11,
-      "change_pct_1d": -2.46,
-      "change_pct_5d": 1.29,
-      "change_pct_20d": -12.77,
-      "ma10": 137.99,
-      "ma20": 135.53,
-      "ma50": 162.61,
+      "last_date": "2026-12-31",
+      "current_price": 134.85,
+      "prev_close": 136.67,
+      "change_pct_1d": -1.33,
+      "change_pct_5d": -4.23,
+      "change_pct_20d": -11.12,
+      "ma10": 139.15,
+      "ma20": 134.68,
+      "ma50": 160.98,
       "ma_structure": "均線交織震盪",
-      "rsi14": 43.7,
+      "rsi14": 42.36,
       "macd": {
-        "dif": -5.728,
-        "dea": -8.693,
-        "histogram": 5.929,
-        "prev_histogram": 6.762,
+        "dif": -5.55,
+        "dea": -8.059,
+        "histogram": 5.019,
+        "prev_histogram": 5.925,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 0.62,
-      "atr14": 6.45,
-      "high_20d": 153.43,
+      "volume_ratio": 0.56,
+      "atr14": 6.09,
+      "high_20d": 152.33,
       "low_20d": 118.25,
-      "range_pos_20d_pct": 52.4,
+      "range_pos_20d_pct": 48.7,
       "unfilled_gaps": [
         {
           "type": "down_gap",
@@ -1058,8 +1050,8 @@
       "psychological_levels": {
         "step": 5.0,
         "below": [
-          135.0,
-          130.0
+          130.0,
+          125.0
         ],
         "above": [
           140.0,
@@ -1068,16 +1060,16 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 130.35,
-          "reason": "2026-12-17 未補裂口上沿"
+          "price": 125.0,
+          "reason": "心理整數關口 (125.0)"
         },
         "s1": {
-          "price": 135.0,
-          "reason": "心理整數關口 (135.0)"
+          "price": 130.35,
+          "reason": "近 10 日低位 (130.35)"
         },
         "r1": {
-          "price": 140.0,
-          "reason": "心理整數關口 (140.0)"
+          "price": 139.15,
+          "reason": "MA10 均線 (139.15)"
         },
         "r2": {
           "price": 145.0,
@@ -1094,29 +1086,29 @@
       "sector": "HBM 儲存晶片",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 116.08,
-      "prev_close": 117.32,
-      "change_pct_1d": -1.06,
-      "change_pct_5d": -7.39,
-      "change_pct_20d": -13.36,
-      "ma10": 126.09,
-      "ma20": 127.32,
-      "ma50": 130.98,
+      "last_date": "2026-12-31",
+      "current_price": 115.24,
+      "prev_close": 116.08,
+      "change_pct_1d": -0.72,
+      "change_pct_5d": -9.61,
+      "change_pct_20d": -12.28,
+      "ma10": 124.78,
+      "ma20": 126.51,
+      "ma50": 130.49,
       "ma_structure": "標準空頭排列 (現價 < MA10 < MA20 < MA50)",
-      "rsi14": 42.31,
+      "rsi14": 41.12,
       "macd": {
-        "dif": -3.107,
-        "dea": -2.353,
-        "histogram": -1.507,
-        "prev_histogram": -0.79,
+        "dif": -3.595,
+        "dea": -2.637,
+        "histogram": -1.916,
+        "prev_histogram": -1.479,
         "state": "綠柱擴大（空頭動能加劇）"
       },
-      "volume_ratio": 1.01,
-      "atr14": 7.25,
+      "volume_ratio": 0.87,
+      "atr14": 6.77,
       "high_20d": 142.18,
-      "low_20d": 115.22,
-      "range_pos_20d_pct": 3.2,
+      "low_20d": 114.03,
+      "range_pos_20d_pct": 4.3,
       "unfilled_gaps": [
         {
           "type": "up_gap",
@@ -1146,7 +1138,7 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 103.26,
+          "price": 103.87,
           "reason": "2.4x ATR14 深層緩衝支撐"
         },
         "s1": {
@@ -1172,29 +1164,29 @@
       "sector": "記憶體半導體",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 698.22,
-      "prev_close": 712.35,
-      "change_pct_1d": -1.98,
-      "change_pct_5d": -9.78,
-      "change_pct_20d": -4.56,
-      "ma10": 772.99,
-      "ma20": 748.47,
-      "ma50": 765.08,
+      "last_date": "2026-12-31",
+      "current_price": 680.03,
+      "prev_close": 698.22,
+      "change_pct_1d": -2.61,
+      "change_pct_5d": -11.8,
+      "change_pct_20d": -5.49,
+      "ma10": 760.82,
+      "ma20": 746.5,
+      "ma50": 760.76,
       "ma_structure": "承壓月季線下方（偏弱結構）",
-      "rsi14": 43.44,
+      "rsi14": 41.22,
       "macd": {
-        "dif": -4.167,
-        "dea": -0.694,
-        "histogram": -6.946,
-        "prev_histogram": 0.653,
-        "state": "剛現空頭死叉"
+        "dif": -9.286,
+        "dea": -2.486,
+        "histogram": -13.599,
+        "prev_histogram": -6.887,
+        "state": "綠柱擴大（空頭動能加劇）"
       },
-      "volume_ratio": 0.68,
-      "atr14": 49.88,
+      "volume_ratio": 0.73,
+      "atr14": 46.6,
       "high_20d": 877.0,
       "low_20d": 653.88,
-      "range_pos_20d_pct": 19.9,
+      "range_pos_20d_pct": 11.7,
       "unfilled_gaps": [
         {
           "type": "up_gap",
@@ -1214,30 +1206,30 @@
       "psychological_levels": {
         "step": 10.0,
         "below": [
-          690.0,
-          680.0
+          670.0,
+          660.0
         ],
         "above": [
-          700.0,
-          710.0
+          690.0,
+          700.0
         ]
       },
       "candidate_levels": {
         "s2": {
-          "price": 653.88,
-          "reason": "近 20 日波段低點 (653.88)"
+          "price": 607.27,
+          "reason": "2026-11-27 未補裂口上沿"
         },
         "s1": {
-          "price": 680.0,
-          "reason": "心理整數關口 (680.0)"
+          "price": 660.0,
+          "reason": "心理整數關口 (660.0)"
         },
         "r1": {
-          "price": 710.0,
-          "reason": "心理整數關口 (710.0)"
+          "price": 700.0,
+          "reason": "心理整數關口 (700.0)"
         },
         "r2": {
-          "price": 748.47,
-          "reason": "MA20 月線 (748.47)"
+          "price": 746.5,
+          "reason": "MA20 月線 (746.5)"
         }
       }
     },
@@ -1250,29 +1242,29 @@
       "sector": "電動車與自動駕駛",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 387.54,
-      "prev_close": 384.24,
-      "change_pct_1d": 0.86,
-      "change_pct_5d": -1.18,
-      "change_pct_20d": -8.7,
-      "ma10": 386.18,
-      "ma20": 381.47,
-      "ma50": 384.42,
+      "last_date": "2026-12-31",
+      "current_price": 389.99,
+      "prev_close": 387.54,
+      "change_pct_1d": 0.63,
+      "change_pct_5d": -1.02,
+      "change_pct_20d": -8.15,
+      "ma10": 388.82,
+      "ma20": 379.74,
+      "ma50": 384.74,
       "ma_structure": "站穩月季線上方（偏多結構）",
-      "rsi14": 52.33,
+      "rsi14": 53.44,
       "macd": {
-        "dif": 1.508,
-        "dea": 0.029,
-        "histogram": 2.958,
-        "prev_histogram": 3.351,
+        "dif": 1.823,
+        "dea": 0.389,
+        "histogram": 2.869,
+        "prev_histogram": 2.958,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 0.62,
-      "atr14": 13.13,
+      "volume_ratio": 0.77,
+      "atr14": 12.62,
       "high_20d": 430.5,
       "low_20d": 343.6,
-      "range_pos_20d_pct": 50.6,
+      "range_pos_20d_pct": 53.4,
       "unfilled_gaps": [
         {
           "type": "down_gap",
@@ -1280,13 +1272,6 @@
           "date": "2026-12-07",
           "lower": 406.2,
           "upper": 408.35
-        },
-        {
-          "type": "down_gap",
-          "label": "未補向下裂口（阻力帶）",
-          "date": "2026-12-28",
-          "lower": 391.25,
-          "upper": 393.0
         }
       ],
       "psychological_levels": {
@@ -1296,26 +1281,26 @@
           370.0
         ],
         "above": [
-          390.0,
-          400.0
+          400.0,
+          410.0
         ]
       },
       "candidate_levels": {
         "s2": {
-          "price": 370.0,
-          "reason": "心理整數關口 (370.0)"
+          "price": 371.08,
+          "reason": "近 10 日低位 (371.08)"
         },
         "s1": {
-          "price": 384.42,
-          "reason": "MA50 季線 (384.42)"
+          "price": 384.74,
+          "reason": "MA50 季線 (384.74)"
         },
         "r1": {
-          "price": 391.25,
-          "reason": "2026-12-28 向下裂口下沿"
-        },
-        "r2": {
           "price": 400.0,
           "reason": "心理整數關口 (400.0)"
+        },
+        "r2": {
+          "price": 406.2,
+          "reason": "2026-12-07 向下裂口下沿"
         }
       }
     },
@@ -1328,29 +1313,29 @@
       "sector": "美股主題 ETF",
       "unit": "",
       "decimals": 2,
-      "last_date": "2026-12-30",
-      "current_price": 151.0,
-      "prev_close": 154.5,
-      "change_pct_1d": -2.27,
-      "change_pct_5d": 0.43,
-      "change_pct_20d": 9.82,
-      "ma10": 152.58,
-      "ma20": 145.89,
-      "ma50": 141.93,
+      "last_date": "2026-12-31",
+      "current_price": 152.34,
+      "prev_close": 151.0,
+      "change_pct_1d": 0.89,
+      "change_pct_5d": -1.66,
+      "change_pct_20d": 8.92,
+      "ma10": 153.09,
+      "ma20": 146.52,
+      "ma50": 142.02,
       "ma_structure": "站穩月季線上方（偏多結構）",
-      "rsi14": 55.7,
+      "rsi14": 57.57,
       "macd": {
-        "dif": 4.007,
-        "dea": 3.252,
-        "histogram": 1.51,
-        "prev_histogram": 2.445,
+        "dif": 3.863,
+        "dea": 3.39,
+        "histogram": 0.945,
+        "prev_histogram": 1.497,
         "state": "紅柱收斂（多頭動能放緩）"
       },
-      "volume_ratio": 0.86,
-      "atr14": 6.35,
+      "volume_ratio": 0.5,
+      "atr14": 6.25,
       "high_20d": 159.9,
       "low_20d": 126.88,
-      "range_pos_20d_pct": 73.0,
+      "range_pos_20d_pct": 77.1,
       "unfilled_gaps": [],
       "psychological_levels": {
         "step": 5.0,
@@ -1365,16 +1350,16 @@
       },
       "candidate_levels": {
         "s2": {
-          "price": 141.93,
-          "reason": "MA50 季線 (141.93)"
+          "price": 146.52,
+          "reason": "MA20 月線 (146.52)"
         },
         "s1": {
-          "price": 145.89,
-          "reason": "MA20 月線 (145.89)"
+          "price": 150.0,
+          "reason": "心理整數關口 (150.0)"
         },
         "r1": {
-          "price": 152.58,
-          "reason": "MA10 均線 (152.58)"
+          "price": 155.0,
+          "reason": "心理整數關口 (155.0)"
         },
         "r2": {
           "price": 159.9,
